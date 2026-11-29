@@ -12,16 +12,7 @@
       "type": "vless",
       "server": "202.37.33.80",
       "port": 443,
-      "uuid": "5aafc2be-9348-4dec-b896-f4a91253bbca",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF3\uD83C\uDDFF New Zealand - VLESS 185.71.230.237:443",
-      "type": "vless",
-      "server": "185.71.230.237",
-      "port": 443,
-      "uuid": "495c7195-85b8-498a-bf20-2ea9ce9175b5",
+      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
       "tls": true,
       "flow": ""
     },
@@ -50,6 +41,14 @@
       "uuid": "817b61c8-9bf0-4365-8a52-e43dfad274a6",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF3\uD83C\uDDFF New Zealand - SS 202.37.33.80:443",
+      "type": "ss",
+      "server": "202.37.33.80",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
     }
   ],
   "proxy_groups": [
@@ -58,10 +57,10 @@
       "type": "url-test",
       "proxies": [
         "\uD83C\uDDF3\uD83C\uDDFF New Zealand - VLESS 202.37.33.80:443",
-        "\uD83C\uDDF3\uD83C\uDDFF New Zealand - VLESS 185.71.230.237:443",
         "\uD83C\uDDF3\uD83C\uDDFF New Zealand - TROJAN 202.37.33.80:443",
         "\uD83C\uDDF3\uD83C\uDDFF New Zealand - VLESS 202.37.33.81:443",
-        "\uD83C\uDDF3\uD83C\uDDFF New Zealand - VLESS 114.23.136.104:443"
+        "\uD83C\uDDF3\uD83C\uDDFF New Zealand - VLESS 114.23.136.104:443",
+        "\uD83C\uDDF3\uD83C\uDDFF New Zealand - SS 202.37.33.80:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,
