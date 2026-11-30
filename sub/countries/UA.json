@@ -8,14 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 195.28.182.217:51348",
-      "type": "ss",
-      "server": "195.28.182.217",
-      "port": 51348,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 185.164.175.81:19999",
       "type": "ss",
       "server": "185.164.175.81",
@@ -24,11 +16,29 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 46.202.30.7:8443",
+      "type": "vless",
+      "server": "46.202.30.7",
+      "port": 8443,
+      "uuid": "7967bf59-57e3-4cde-9898-527b0fe60022",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 87.76.154.28:57231",
       "type": "vless",
       "server": "87.76.154.28",
       "port": 57231,
       "uuid": "c34a41b6-598f-46ac-bea3-8b39a906f922",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 217.24.170.234:44763",
+      "type": "vless",
+      "server": "217.24.170.234",
+      "port": 44763,
+      "uuid": "4985e186-ae19-4dd7-a02e-3d7066119db1",
       "tls": true,
       "flow": ""
     },
@@ -75,10 +85,10 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 5.188.6.8:989",
+      "name": "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 195.28.182.217:51348",
       "type": "ss",
-      "server": "5.188.6.8",
-      "port": 989,
+      "server": "195.28.182.217",
+      "port": 51348,
       "cipher": "auto",
       "password": ""
     },
@@ -226,15 +236,16 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 195.28.182.217:51348",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 185.164.175.81:19999",
+        "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 46.202.30.7:8443",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 87.76.154.28:57231",
+        "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 217.24.170.234:44763",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 37.19.218.197:8389",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 156.146.50.102:50695",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - TROJAN 46.202.30.216:2096",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 46.202.30.254:8880",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 144.31.131.192:443",
-        "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 5.188.6.8:989",
+        "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 195.28.182.217:51348",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - SS 178.95.176.16:1080",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 91.231.182.187:21341",
         "\uD83C\uDDFA\uD83C\uDDE6 Ukraine - VLESS 91.231.182.187:20977",

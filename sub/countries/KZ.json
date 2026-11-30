@@ -8,18 +8,18 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.166:8443",
+      "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.173:8443",
       "type": "vless",
-      "server": "196.198.111.166",
+      "server": "196.198.111.173",
       "port": 8443,
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.173:8443",
+      "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.166:8443",
       "type": "vless",
-      "server": "196.198.111.173",
+      "server": "196.198.111.166",
       "port": 8443,
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
       "tls": true,
@@ -47,15 +47,6 @@
       "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.179:8443",
       "type": "vless",
       "server": "196.198.111.179",
-      "port": 8443,
-      "uuid": "0173d52e-8e1b-4681-831e-11529677b72f",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.180:8443",
-      "type": "vless",
-      "server": "196.198.111.180",
       "port": 8443,
       "uuid": "0173d52e-8e1b-4681-831e-11529677b72f",
       "tls": true,
@@ -167,6 +158,15 @@
       "port": 8443,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.180:8443",
+      "type": "vless",
+      "server": "196.198.111.180",
+      "port": 8443,
+      "uuid": "0173d52e-8e1b-4681-831e-11529677b72f",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - SS 196.198.111.166:8443",
@@ -1356,12 +1356,11 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.166:8443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.173:8443",
+        "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.166:8443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.130:443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.146:443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.179:8443",
-        "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.180:8443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 38.107.234.57:8443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 185.136.12.190:443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 185.136.12.28:8443",
@@ -1375,6 +1374,7 @@
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - HYSTERIA2 194.238.40.185:443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 91.217.10.237:443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - SS 196.198.111.173:8443",
+        "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 196.198.111.180:8443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - SS 196.198.111.166:8443",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - VLESS 109.248.170.119:13447",
         "\uD83C\uDDF0\uD83C\uDDFF Kazakhstan - SS 196.198.111.146:443",
