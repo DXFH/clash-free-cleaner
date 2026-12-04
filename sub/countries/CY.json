@@ -8,29 +8,21 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.114:8880",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - TROJAN 45.82.253.234:28443",
+      "type": "trojan",
+      "server": "45.82.253.234",
+      "port": 28443,
+      "password": "750a29bf-0a40-437f-b120-38de74ae7eaf",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.80:8880",
       "type": "vless",
-      "server": "45.82.251.114",
+      "server": "45.82.251.80",
       "port": 8880,
       "uuid": "e4824193-4f54-453b-d037-88368e85ef0e",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - TROJAN 45.82.253.237:28443",
-      "type": "trojan",
-      "server": "45.82.253.237",
-      "port": 28443,
-      "password": "a1b16d10-4f43-4dd9-8c4f-52065b2b0910",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 213.169.137.221:989",
-      "type": "ss",
-      "server": "213.169.137.221",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.180:8880",
@@ -42,11 +34,11 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.183.156:12794",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.128.54.17:443",
       "type": "vless",
-      "server": "45.88.183.156",
-      "port": 12794,
-      "uuid": "08704c01-7edb-454a-98a2-328ccb9936fa",
+      "server": "45.128.54.17",
+      "port": 443,
+      "uuid": "297df885-9161-46cb-94d4-90a8a8489645",
       "tls": true,
       "flow": ""
     },
@@ -75,6 +67,15 @@
       "uuid": "1d46250c-f015-439d-a7fd-c4d9e2a4c63d",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.186.177:23545",
+      "type": "vless",
+      "server": "45.15.186.177",
+      "port": 23545,
+      "uuid": "254c0d38-c3b3-46cc-879b-b16191c1a7fb",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.125.121:2066",
@@ -113,6 +114,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.177.226:443",
+      "type": "vless",
+      "server": "45.88.177.226",
+      "port": 443,
+      "uuid": "5b5db18f-73cb-4d57-ae1a-0f7c4bd3c3af",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.122.52:8443",
       "type": "vless",
       "server": "2.56.122.52",
@@ -129,15 +139,6 @@
       "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.178.226:443",
-      "type": "vless",
-      "server": "45.15.178.226",
-      "port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.115:9543",
@@ -165,6 +166,15 @@
       "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 213.111.177.107:443",
+      "type": "vless",
+      "server": "213.111.177.107",
+      "port": 443,
+      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.28.242:40443",
@@ -230,15 +240,6 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.80:8880",
-      "type": "vless",
-      "server": "45.82.251.80",
-      "port": 8880,
-      "uuid": "e4824193-4f54-453b-d037-88368e85ef0e",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.12.143.191:20329",
       "type": "vless",
       "server": "45.12.143.191",
@@ -248,57 +249,106 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.15.186.205:1080",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.232:38611",
+      "type": "vless",
+      "server": "45.88.176.232",
+      "port": 38611,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.89.105.218:443",
       "type": "ss",
-      "server": "45.15.186.205",
-      "port": 1080,
+      "server": "45.89.105.218",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.178.99:777",
-      "type": "vless",
-      "server": "45.15.178.99",
-      "port": 777,
-      "uuid": "9b253cd2-1c1f-4e90-afdd-dff905ff4ab4",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.97:9543",
-      "type": "vless",
-      "server": "132.243.242.97",
-      "port": 9543,
-      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.167.171:443",
-      "type": "vless",
-      "server": "45.15.167.171",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.92.143.1:443",
+      "type": "ss",
+      "server": "45.92.143.1",
       "port": 443,
-      "uuid": "f4b08bf1-d9bd-4755-aa88-ba922282c608",
-      "tls": true,
-      "flow": "xtls-rprx-vision#\uD83D\uDD25Join\u002BTelegram:@Farah_VPN\uD83D\uDFE3"
+      "cipher": "auto",
+      "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.169.84:777",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.178.226:443",
       "type": "vless",
-      "server": "45.15.169.84",
-      "port": 777,
-      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
+      "server": "45.15.178.226",
+      "port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.246:9543",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.167.13:443",
       "type": "vless",
-      "server": "132.243.242.246",
-      "port": 9543,
-      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
+      "server": "45.15.167.13",
+      "port": 443,
+      "uuid": "1lpxy6haqm",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.114:8880",
+      "type": "vless",
+      "server": "45.82.251.114",
+      "port": 8880,
+      "uuid": "e4824193-4f54-453b-d037-88368e85ef0e",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.183.156:12794",
+      "type": "vless",
+      "server": "45.88.183.156",
+      "port": 12794,
+      "uuid": "08704c01-7edb-454a-98a2-328ccb9936fa",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 171.22.114.248:27394",
+      "type": "ss",
+      "server": "171.22.114.248",
+      "port": 27394,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.88.176.223:443",
+      "type": "ss",
+      "server": "45.88.176.223",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.248:27394",
+      "type": "vless",
+      "server": "171.22.114.248",
+      "port": 27394,
+      "uuid": "00b0d4de-b126-4511-87c1-8f1feb462fa6",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 213.169.137.221:989",
+      "type": "ss",
+      "server": "213.169.137.221",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.216:9543",
+      "type": "ss",
+      "server": "132.243.242.216",
+      "port": 9543,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.245.173:80",
@@ -325,66 +375,6 @@
       "uuid": "e4824193-4f54-453b-d037-88368e85ef0e",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.244:9543",
-      "type": "vless",
-      "server": "132.243.242.244",
-      "port": 9543,
-      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 171.22.114.248:27394",
-      "type": "ss",
-      "server": "171.22.114.248",
-      "port": 27394,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.128.54.17:443",
-      "type": "vless",
-      "server": "45.128.54.17",
-      "port": 443,
-      "uuid": "297df885-9161-46cb-94d4-90a8a8489645",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.248:27394",
-      "type": "vless",
-      "server": "171.22.114.248",
-      "port": 27394,
-      "uuid": "00b0d4de-b126-4511-87c1-8f1feb462fa6",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.88.176.223:443",
-      "type": "ss",
-      "server": "45.88.176.223",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.216:9543",
-      "type": "ss",
-      "server": "132.243.242.216",
-      "port": 9543,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.167.13:443",
-      "type": "vless",
-      "server": "45.15.167.13",
-      "port": 443,
-      "uuid": "1lpxy6haqm",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VMESS 195.85.59.95:2082",
@@ -556,15 +546,6 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.125.209:80",
-      "type": "vless",
-      "server": "2.56.125.209",
-      "port": 80,
-      "uuid": "46e98c52-cfb4-404f-8163-8b1ba208d52b",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.179.239:443",
       "type": "vless",
       "server": "2.56.179.239",
@@ -664,6 +645,33 @@
       "flow": "#%F0%9F%87%BA%F0%9F%87%B2%F0%9F%87%BA%F0%9F%87%B2TM"
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.244:9543",
+      "type": "vless",
+      "server": "132.243.242.244",
+      "port": 9543,
+      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.246:9543",
+      "type": "vless",
+      "server": "132.243.242.246",
+      "port": 9543,
+      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.97:9543",
+      "type": "vless",
+      "server": "132.243.242.97",
+      "port": 9543,
+      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.83.140.34:8443",
       "type": "vless",
       "server": "45.83.140.34",
@@ -705,6 +713,15 @@
       "server": "195.26.229.3",
       "port": 8880,
       "uuid": "b5441b0d-2147-4898-8a6a-9b2c87f58382",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.169.84:777",
+      "type": "vless",
+      "server": "45.15.169.84",
+      "port": 777,
+      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
       "tls": true,
       "flow": ""
     },
@@ -817,11 +834,11 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.152.108:443",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.232:45126",
       "type": "vless",
-      "server": "45.15.152.108",
-      "port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "server": "45.88.176.232",
+      "port": 45126,
+      "uuid": "adc1bb9f-9685-49f9-9d21-9607268a2bf9",
       "tls": true,
       "flow": ""
     },
@@ -884,15 +901,6 @@
       "uuid": "8b648e4c-ac38-4809-951b-e1c8862b13d1",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.232:45126",
-      "type": "vless",
-      "server": "45.88.176.232",
-      "port": 45126,
-      "uuid": "adc1bb9f-9685-49f9-9d21-9607268a2bf9",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 194.55.166.65:2087",
@@ -981,15 +989,6 @@
       "server": "195.26.229.86",
       "port": 443,
       "uuid": "b2593749-691c-428c-9481-14979cba3446",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 213.111.177.107:443",
-      "type": "vless",
-      "server": "213.111.177.107",
-      "port": 443,
-      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d",
       "tls": true,
       "flow": ""
     },
@@ -1228,20 +1227,20 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.78:8880",
-      "type": "vless",
-      "server": "45.82.251.78",
-      "port": 8880,
-      "uuid": "e4824193-4f54-453b-d037-88368e85ef0e",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.244:8880",
       "type": "vless",
       "server": "171.22.114.244",
       "port": 8880,
       "uuid": "df0680ca-e43c-498d-ed86-8e196eedd012",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.12.109.210:8443",
+      "type": "vless",
+      "server": "45.12.109.210",
+      "port": 8443,
+      "uuid": "a30c4424aa3e4292bcc97958ce74d7fc",
       "tls": true,
       "flow": ""
     },
@@ -1327,18 +1326,18 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 5.253.30.99:40443",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 5.253.31.24:443",
       "type": "ss",
-      "server": "5.253.30.99",
-      "port": 40443,
+      "server": "5.253.31.24",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 2.56.120.58:443",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 5.253.30.99:40443",
       "type": "ss",
-      "server": "2.56.120.58",
-      "port": 443,
+      "server": "5.253.30.99",
+      "port": 40443,
       "cipher": "auto",
       "password": ""
     },
@@ -1375,18 +1374,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.244:9543",
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.97:9543",
       "type": "ss",
-      "server": "132.243.242.244",
+      "server": "132.243.242.97",
       "port": 9543,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.92.143.1:443",
-      "type": "ss",
-      "server": "45.92.143.1",
-      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -1394,6 +1385,14 @@
       "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 171.22.114.98:443",
       "type": "ss",
       "server": "171.22.114.98",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.86.60.190:443",
+      "type": "ss",
+      "server": "45.86.60.190",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -1420,24 +1419,25 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.114:8880",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - TROJAN 45.82.253.237:28443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 213.169.137.221:989",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - TROJAN 45.82.253.234:28443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.80:8880",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.180:8880",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.183.156:12794",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.128.54.17:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.15.166.254:1080",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.86.60.174:16443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 91.92.137.165:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.186.177:23545",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.125.121:2066",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.30.99:40443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.129.3:2053",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.212.205:41503",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.177.226:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.122.52:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.120.58:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.178.226:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.115:9543",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.216:9543",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.40:9543",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 213.111.177.107:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.28.242:40443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.92.143.1:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.223:443",
@@ -1445,24 +1445,22 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.89.105.218:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.92.143.2:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.42.164:40443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.80:8880",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.12.143.191:20329",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.15.186.205:1080",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.178.99:777",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.97:9543",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.167.171:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.169.84:777",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.246:9543",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.232:38611",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.89.105.218:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.92.143.1:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.178.226:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.167.13:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.114:8880",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.183.156:12794",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 171.22.114.248:27394",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.88.176.223:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.248:27394",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 213.169.137.221:989",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.216:9543",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.245.173:80",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 213.169.137.214:989",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.141:8880",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.244:9543",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 171.22.114.248:27394",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.128.54.17:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.248:27394",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.88.176.223:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.216:9543",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.167.13:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VMESS 195.85.59.95:2082",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VMESS 195.85.59.161:8080",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 91.148.135.31:990",
@@ -1483,7 +1481,6 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.183.100:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.170.183:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.212.204:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.125.209:80",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.179.239:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.179.89:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.183.55:2053",
@@ -1495,11 +1492,15 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.208:8880",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.249:8880",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.98:8880",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.244:9543",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.246:9543",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 132.243.242.97:9543",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.83.140.34:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.85.59.95:2082",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.30:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.30.168:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.3:8880",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.169.84:777",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.83.21.107:59997",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.12.144.89:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.85.59.161:2095",
@@ -1512,7 +1513,7 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 194.76.155.12:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.162.178:33826",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.31.13:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.152.108:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.232:45126",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.98:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.156:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 185.166.154.111:443",
@@ -1520,7 +1521,6 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.88.183.55:2053",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.149.115.148:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.149.115.148:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.88.176.232:45126",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 194.55.166.65:2087",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.120:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.127:443",
@@ -1531,7 +1531,6 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.235:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.32:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 195.26.229.86:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 213.111.177.107:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.249.42:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.83.21.88:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 2.56.126.43:10443",
@@ -1558,8 +1557,8 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.28.240:2443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.86.60.190:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 5.253.31.24:443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.82.251.78:8880",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 171.22.114.244:8880",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.12.109.210:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - VLESS 45.15.162.212:8443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - TROJAN 45.12.109.195:9443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.83.142.237:443",
@@ -1570,15 +1569,15 @@
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.15.185.70:990",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.15.162.208:17499",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.15.162.92:64351",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 5.253.31.24:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 5.253.30.99:40443",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 2.56.120.58:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 194.55.167.133:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.82.251.115:8880",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 185.166.154.111:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.115:9543",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.244:9543",
-        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.92.143.1:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 132.243.242.97:9543",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 171.22.114.98:443",
+        "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 45.86.60.190:443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 5.253.42.164:40443",
         "\uD83C\uDDE8\uD83C\uDDFE Cyprus - SS 2.56.126.43:10443"
       ],
