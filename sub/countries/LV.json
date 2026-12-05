@@ -8,18 +8,10 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9029",
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.86:51348",
       "type": "ss",
-      "server": "185.135.86.173",
-      "port": 9029,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9025",
-      "type": "ss",
-      "server": "185.135.86.173",
-      "port": 9025,
+      "server": "185.135.86.86",
+      "port": 51348,
       "cipher": "auto",
       "password": ""
     },
@@ -32,10 +24,18 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9031",
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9020",
       "type": "ss",
       "server": "185.135.86.173",
-      "port": 9031,
+      "port": 9020,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9019",
+      "type": "ss",
+      "server": "185.135.86.173",
+      "port": 9019,
       "cipher": "auto",
       "password": ""
     },
@@ -158,6 +158,15 @@
       "uuid": "27f2ae85-3e15-4a9a-9c71-49ee032e7b26",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 195.123.213.28:443",
+      "type": "vless",
+      "server": "195.123.213.28",
+      "port": 443,
+      "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 45.38.143.210:30584",
@@ -392,26 +401,26 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9037",
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9029",
       "type": "ss",
       "server": "185.135.86.173",
-      "port": 9037,
+      "port": 9029,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9000",
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9025",
       "type": "ss",
       "server": "185.135.86.173",
-      "port": 9000,
+      "port": 9025,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9019",
+      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9031",
       "type": "ss",
       "server": "185.135.86.173",
-      "port": 9019,
+      "port": 9031,
       "cipher": "auto",
       "password": ""
     },
@@ -466,15 +475,6 @@
       "port": 989,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 195.123.213.28:443",
-      "type": "vless",
-      "server": "195.123.213.28",
-      "port": 443,
-      "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.175:9036",
@@ -871,10 +871,10 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9029",
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9025",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.86:51348",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9040",
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9031",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9020",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9019",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 94.183.234.245:443",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 109.248.148.141:11471",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.175:9033",
@@ -891,6 +891,7 @@
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 195.135.252.28:443",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 217.28.48.29:25752",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - HYSTERIA2 104.165.205.42:8443",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 195.123.213.28:443",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 45.38.143.210:30584",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 46.183.217.204:990",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 109.248.148.138:11468",
@@ -917,16 +918,15 @@
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 195.123.209.159:8443",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 45.43.79.73:443",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 194.58.34.91:2020",
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9037",
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9000",
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9019",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9029",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9025",
+        "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.173:9031",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 193.164.155.121:34572",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 193.163.203.76:50547",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - TROJAN 138.124.182.202:39141",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 193.163.203.76:50592",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 193.163.203.76:50580",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 46.183.217.232:989",
-        "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 195.123.213.28:443",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 185.135.86.175:9036",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - SS 31.56.196.126:1080",
         "\uD83C\uDDF1\uD83C\uDDFB Latvia - VLESS 46.8.230.143:8443",
