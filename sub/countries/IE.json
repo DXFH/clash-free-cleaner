@@ -8,17 +8,25 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 146.70.48.53:50168",
-      "type": "ss",
-      "server": "146.70.48.53",
-      "port": 50168,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 34.253.231.7:22222",
+      "type": "trojan",
+      "server": "34.253.231.7",
+      "port": 22222,
+      "password": "telegram-id-directvpn",
+      "tls": true
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 3.252.69.131:22222",
+      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 54.78.157.126:22222",
       "type": "trojan",
-      "server": "3.252.69.131",
+      "server": "54.78.157.126",
+      "port": 22222,
+      "password": "telegram-id-privatevpns",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 3.253.67.209:22222",
+      "type": "trojan",
+      "server": "3.253.67.209",
       "port": 22222,
       "password": "telegram-id-privatevpns",
       "tls": true
@@ -168,6 +176,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 146.70.48.53:50168",
+      "type": "ss",
+      "server": "146.70.48.53",
+      "port": 50168,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.71.5:443",
       "type": "vless",
       "server": "83.141.71.5",
@@ -219,6 +235,15 @@
       "port": 443,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.70.102:443",
+      "type": "vless",
+      "server": "83.141.70.102",
+      "port": 443,
+      "uuid": "b247d9fc-188a-4d45-86e4-8bc76b5e732b",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 83.141.91.114:443",
@@ -714,8 +739,9 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 146.70.48.53:50168",
-        "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 3.252.69.131:22222",
+        "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 34.253.231.7:22222",
+        "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 54.78.157.126:22222",
+        "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 3.253.67.209:22222",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 212.80.221.222:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 74.234.59.81:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 20.223.236.165:443",
@@ -734,12 +760,14 @@
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 20.123.34.66:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 94.245.92.85:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 3.248.201.197:443",
+        "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 146.70.48.53:50168",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.71.5:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.74.58:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.91.114:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.70.167:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.92.168:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 20.107.193.38:443",
+        "\uD83C\uDDEE\uD83C\uDDEA Ireland - VLESS 83.141.70.102:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 83.141.91.114:443",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - SS 40.115.121.217:25579",
         "\uD83C\uDDEE\uD83C\uDDEA Ireland - TROJAN 52.19.49.176:22222",

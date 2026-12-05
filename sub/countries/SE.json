@@ -8,33 +8,17 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.49.224.224:22222",
-      "type": "trojan",
-      "server": "13.49.224.224",
-      "port": 22222,
-      "password": "telegram-id-directvpn",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.50.16.231:22222",
-      "type": "trojan",
-      "server": "13.50.16.231",
-      "port": 22222,
-      "password": "telegram-id-privatevpns",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.214:443",
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.212:443",
       "type": "ss",
-      "server": "37.19.222.214",
+      "server": "37.19.222.212",
       "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 16.171.58.121:22222",
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.50.16.231:22222",
       "type": "trojan",
-      "server": "16.171.58.121",
+      "server": "13.50.16.231",
       "port": 22222,
       "password": "telegram-id-privatevpns",
       "tls": true
@@ -49,6 +33,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 31.77.144.255:8444",
+      "type": "vless",
+      "server": "31.77.144.255",
+      "port": 8444,
+      "uuid": "95580a09-cce7-4b62-af74-a514083ba9e4",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.49.46.49:22222",
       "type": "trojan",
       "server": "13.49.46.49",
@@ -57,12 +50,20 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.212:443",
-      "type": "ss",
-      "server": "37.19.222.212",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.48.45.205:22222",
+      "type": "trojan",
+      "server": "13.48.45.205",
+      "port": 22222,
+      "password": "telegram-id-privatevpns",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.48.202.26:22222",
+      "type": "trojan",
+      "server": "13.48.202.26",
+      "port": 22222,
+      "password": "telegram-id-privatevpns",
+      "tls": true
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 138.199.55.243:19999",
@@ -71,15 +72,6 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 94.185.83.38:443",
-      "type": "vless",
-      "server": "94.185.83.38",
-      "port": 443,
-      "uuid": "e7fcb8cf-318b-0002-bf77-890dda2ca769",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 51.21.253.12:58317",
@@ -277,15 +269,6 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 31.77.144.255:8444",
-      "type": "vless",
-      "server": "31.77.144.255",
-      "port": 8444,
-      "uuid": "95580a09-cce7-4b62-af74-a514083ba9e4",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.117.88.9:8443",
       "type": "vless",
       "server": "185.117.88.9",
@@ -318,6 +301,15 @@
       "server": "185.189.45.195",
       "port": 443,
       "uuid": "dd5bed0b-ee77-481b-9f2c-250a632ddd9f",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 94.185.83.38:443",
+      "type": "vless",
+      "server": "94.185.83.38",
+      "port": 443,
+      "uuid": "e7fcb8cf-318b-0002-bf77-890dda2ca769",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -356,15 +348,6 @@
       "uuid": "252f7811-d86f-4dc2-97e0-83d3172ef4b8",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 56.228.1.76:8052",
-      "type": "vless",
-      "server": "56.228.1.76",
-      "port": 8052,
-      "uuid": "4bf21c3c-b27c-457c-8dd3-41b32b13b011",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 121.127.46.147:989",
@@ -506,6 +489,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.214:443",
+      "type": "ss",
+      "server": "37.19.222.214",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 185.146.173.152:80",
       "type": "ss",
       "server": "185.146.173.152",
@@ -543,6 +534,14 @@
       "server": "185.146.173.158",
       "port": 443,
       "password": "auto",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 56.228.1.76:8054",
+      "type": "trojan",
+      "server": "56.228.1.76",
+      "port": 8054,
+      "password": "bkod2kzcke1rgm5u",
       "tls": true
     },
     {
@@ -722,6 +721,15 @@
       "server": "185.146.173.38",
       "port": 80,
       "uuid": "44912129-199f-5742-897a-442d8960dd15",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 56.228.1.76:2080",
+      "type": "vless",
+      "server": "56.228.1.76",
+      "port": 2080,
+      "uuid": "4bf21c3c-b27c-457c-8dd3-41b32b13b011",
       "tls": true,
       "flow": ""
     },
@@ -1284,30 +1292,6 @@
       "flow": "#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%20%40v2logy%20%231"
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 13.49.241.14:27092",
-      "type": "ss",
-      "server": "13.49.241.14",
-      "port": 27092,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.211:443",
-      "type": "ss",
-      "server": "37.19.222.211",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.97.245:2340",
-      "type": "ss",
-      "server": "46.246.97.245",
-      "port": 2340,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 77.110.121.202:23164",
       "type": "vless",
       "server": "77.110.121.202",
@@ -1384,7 +1368,7 @@
       "type": "vless",
       "server": "185.146.173.185",
       "port": 2095,
-      "uuid": "5c7d90fe-f7d5-40bf-bfca-7726d5e44786",
+      "uuid": "f69052a7-2ed3-4196-87f0-4cf90a35ab79",
       "tls": true,
       "flow": ""
     },
@@ -1407,13 +1391,12 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 89.22.224.146:43788",
-      "type": "vless",
-      "server": "89.22.224.146",
-      "port": 43788,
-      "uuid": "acc10ba5-a222-44b3-8a1a-4f247ffc6466",
-      "tls": true,
-      "flow": ""
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 13.49.241.14:27092",
+      "type": "ss",
+      "server": "13.49.241.14",
+      "port": 27092,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 2.26.124.209:443",
@@ -1423,6 +1406,15 @@
       "uuid": "848951d4-c5a5-484c-897d-d777929bcdc2",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 89.22.224.146:43788",
+      "type": "vless",
+      "server": "89.22.224.146",
+      "port": 43788,
+      "uuid": "acc10ba5-a222-44b3-8a1a-4f247ffc6466",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 16.171.137.43:8080",
@@ -2517,6 +2509,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.67:8880",
+      "type": "vless",
+      "server": "185.146.173.67",
+      "port": 8880,
+      "uuid": "7de38e1d-0442-463c-9527-026e9237dbde",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 84.32.217.165:443",
       "type": "vless",
       "server": "84.32.217.165",
@@ -2524,6 +2525,14 @@
       "uuid": "114ffca4-c2e6-4eea-8110-52bd041955b3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.97.245:2340",
+      "type": "ss",
+      "server": "46.246.97.245",
+      "port": 2340,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.97.195:23931",
@@ -2613,15 +2622,6 @@
       "server": "185.146.173.43",
       "port": 2095,
       "uuid": "cfb6d9ad-7a14-4061-b159-8902fd73bb57",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.67:8880",
-      "type": "vless",
-      "server": "185.146.173.67",
-      "port": 8880,
-      "uuid": "7de38e1d-0442-463c-9527-026e9237dbde",
       "tls": true,
       "flow": ""
     },
@@ -3118,15 +3118,14 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.49.224.224:22222",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.50.16.231:22222",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.214:443",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 16.171.58.121:22222",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 5.178.109.174:14430",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.49.46.49:22222",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.212:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.50.16.231:22222",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 5.178.109.174:14430",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 31.77.144.255:8444",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.49.46.49:22222",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.48.45.205:22222",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 13.48.202.26:22222",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 138.199.55.243:19999",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 94.185.83.38:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 51.21.253.12:58317",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 172.238.244.13:17000",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 95.143.196.97:443",
@@ -3149,16 +3148,15 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 31.77.158.172:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 191.44.114.204:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 2.26.124.79:443",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 31.77.144.255:8444",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.117.88.9:8443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.58:80",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.20:80",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.189.45.195:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 94.185.83.38:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 193.23.200.213:45011",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.206:2095",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 13.53.38.253:2083",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.189.47.107:443",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 56.228.1.76:8052",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 121.127.46.147:989",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 51.20.160.11:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - HYSTERIA2 2.27.23.242:443",
@@ -3191,11 +3189,13 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 194.59.250.52:18501",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 13.60.209.163:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.213:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.214:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 185.146.173.152:80",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 70.34.207.14:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 185.146.173.52:8880",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 45.91.171.116:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 185.146.173.158:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - TROJAN 56.228.1.76:8054",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.68:2095",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 46.246.97.218:2052",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.32:80",
@@ -3216,6 +3216,7 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.46:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.69:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.38:80",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 56.228.1.76:2080",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.58:2082",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.37:2095",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.24:8880",
@@ -3278,9 +3279,7 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.18:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.158:80",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.237:80",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 13.49.241.14:27092",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 37.19.222.211:443",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.97.245:2340",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - HYSTERIA2 2.26.101.147:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 77.110.121.202:23164",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.2:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.3:443",
@@ -3292,8 +3291,9 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.185:2095",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.200:8880",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 138.199.55.246:52014",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 89.22.224.146:43788",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 13.49.241.14:27092",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 2.26.124.209:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 89.22.224.146:43788",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 16.171.137.43:8080",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 16.170.148.222:443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.37:80",
@@ -3416,7 +3416,9 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 46.246.97.245:8443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 70.34.214.175:10995",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 41.216.182.98:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.67:8880",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 84.32.217.165:443",
+        "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.97.245:2340",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.97.195:23931",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.96.30:31561",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - SS 46.246.96.191:15721",
@@ -3428,7 +3430,6 @@
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.25:80",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.237:8080",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.43:2095",
-        "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 185.146.173.67:8880",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 79.141.174.148:8443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 2.26.55.145:1443",
         "\uD83C\uDDF8\uD83C\uDDEA Sweden - VLESS 2.26.124.199:443",
