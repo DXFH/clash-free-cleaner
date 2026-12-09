@@ -8,20 +8,20 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.123.246.15:51348",
+      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 212.102.38.41:443",
       "type": "ss",
-      "server": "195.123.246.15",
-      "port": 51348,
+      "server": "212.102.38.41",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - TROJAN 92.118.149.85:443",
-      "type": "trojan",
-      "server": "92.118.149.85",
+      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 212.102.38.88:443",
+      "type": "ss",
+      "server": "212.102.38.88",
       "port": 443,
-      "password": "3gLlCYBipVwr6Y5F",
-      "tls": true
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 194.87.233.93:46190",
@@ -168,6 +168,14 @@
       "type": "ss",
       "server": "178.208.91.118",
       "port": 19805,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.123.246.15:51348",
+      "type": "ss",
+      "server": "195.123.246.15",
+      "port": 51348,
       "cipher": "auto",
       "password": ""
     },
@@ -362,6 +370,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.182.89.112:443",
+      "type": "vless",
+      "server": "95.182.89.112",
+      "port": 443,
+      "uuid": "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 194.182.79.111:39518",
       "type": "vless",
       "server": "194.182.79.111",
@@ -378,6 +395,14 @@
       "uuid": "aa8b969e-b90e-400e-a36b-9e3cd6722e57",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.133.93.227:9543",
+      "type": "ss",
+      "server": "195.133.93.227",
+      "port": 9543,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 2.26.160.79:443",
@@ -756,6 +781,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 103.118.211.224:8443",
+      "type": "vless",
+      "server": "103.118.211.224",
+      "port": 8443,
+      "uuid": "2da4d8ab-7070-40d2-b8e4-a3e967537b8c",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.85.232.23:443",
       "type": "vless",
       "server": "95.85.232.23",
@@ -919,8 +953,8 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.123.246.15:51348",
-        "\uD83C\uDDE8\uD83C\uDDFF Czechia - TROJAN 92.118.149.85:443",
+        "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 212.102.38.41:443",
+        "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 212.102.38.88:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 194.87.233.93:46190",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.182.80.144:8443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.85.231.3:2087",
@@ -940,6 +974,7 @@
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 194.182.79.46:14888",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - HY2 151.249.104.35:34623",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 178.208.91.118:19805",
+        "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.123.246.15:51348",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.181.160.6:990",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 143.244.58.102:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - TROJAN 195.133.93.135:443",
@@ -962,8 +997,10 @@
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 188.130.208.220:5443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 67.159.18.8:8443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 195.85.23.54:2053",
+        "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.182.89.112:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 194.182.79.111:39518",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 81.2.233.201:23664",
+        "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 195.133.93.227:9543",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 2.26.160.79:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - SS 194.87.179.169:40928",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 132.243.203.243:8443",
@@ -1006,6 +1043,7 @@
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 5.39.202.72:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.182.89.57:25020",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.182.95.177:10849",
+        "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 103.118.211.224:8443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.85.232.23:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.85.231.28:443",
         "\uD83C\uDDE8\uD83C\uDDFF Czechia - VLESS 95.85.234.66:443",
