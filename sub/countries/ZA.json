@@ -8,18 +8,18 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.165.160:16233",
-      "type": "ss",
-      "server": "102.133.165.160",
-      "port": 16233,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.156.224:443",
       "type": "ss",
       "server": "102.37.156.224",
       "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.165.160:16233",
+      "type": "ss",
+      "server": "102.133.165.160",
+      "port": 16233,
       "cipher": "auto",
       "password": ""
     },
@@ -80,14 +80,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.168.233.69:443",
-      "type": "ss",
-      "server": "4.168.233.69",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 31.43.191.99:443",
       "type": "vless",
       "server": "31.43.191.99",
@@ -105,10 +97,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.165.47.134:47121",
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.168.233.69:443",
       "type": "ss",
-      "server": "102.165.47.134",
-      "port": 47121,
+      "server": "4.168.233.69",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -117,6 +109,14 @@
       "type": "ss",
       "server": "102.165.20.38",
       "port": 8389,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.165.47.134:47121",
+      "type": "ss",
+      "server": "102.165.47.134",
+      "port": 47121,
       "cipher": "auto",
       "password": ""
     },
@@ -150,14 +150,6 @@
       "type": "ss",
       "server": "156.38.168.58",
       "port": 990,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.111.8:443",
-      "type": "ss",
-      "server": "102.37.111.8",
-      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -483,22 +475,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 40.123.240.235:443",
-      "type": "ss",
-      "server": "40.123.240.235",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.209.198:443",
-      "type": "ss",
-      "server": "20.164.209.198",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.177.189.29:8880",
       "type": "vless",
       "server": "102.177.189.29",
@@ -523,6 +499,22 @@
       "port": 15813,
       "password": "H8Gwt1EIq-jxr%3Dg%23",
       "tls": true
+    },
+    {
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 40.123.240.235:443",
+      "type": "ss",
+      "server": "40.123.240.235",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.209.198:443",
+      "type": "ss",
+      "server": "20.164.209.198",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.220.82:443",
@@ -570,8 +562,8 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.165.160:16233",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.156.224:443",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.165.160:16233",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.205.35:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.221.224.246:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.204.82:443",
@@ -579,16 +571,15 @@
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.213.247:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.220.189:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.210.249:443",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.168.233.69:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 31.43.191.99:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.41.33:443",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.165.47.134:47121",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.168.233.69:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.165.20.38:8389",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.165.47.134:47121",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.37.156.224:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.45.116:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.87.216.236:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 156.38.168.58:990",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.111.8:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.87.212.8:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.168.234.190:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 38.54.64.62:17161",
@@ -627,11 +618,11 @@
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 34.35.186.228:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 34.35.189.111:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.37.155.79:443",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 40.123.240.235:443",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.209.198:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.177.189.29:8880",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.177.176.213:8880",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - TROJAN 139.84.233.136:15813",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 40.123.240.235:443",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.209.198:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.220.82:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 160.123.255.50:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 160.123.255.67:443",
