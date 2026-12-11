@@ -8,13 +8,13 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 89.44.242.222:29500",
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 193.151.135.21:44443",
       "type": "vless",
-      "server": "89.44.242.222",
-      "port": 29500,
-      "uuid": "888a20e2-fc3f-4f52-973c-36a6386225b8",
+      "server": "193.151.135.21",
+      "port": 44443,
+      "uuid": "53fff6cc-b4ec-43e8-ade5-e0c42972fc33",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 37.152.175.109:11842",
@@ -357,11 +357,19 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.240:443",
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.226.140.140:8880",
+      "type": "ss",
+      "server": "185.226.140.140",
+      "port": 8880,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 88.135.43.117:249",
       "type": "vless",
-      "server": "176.117.107.240",
-      "port": 443,
-      "uuid": "4a445a2f-45e1-4549-87cd-86f8aab4641e",
+      "server": "88.135.43.117",
+      "port": 249,
+      "uuid": "92e400bc-6590-442e-e40e-4deb818b894b",
       "tls": true,
       "flow": ""
     },
@@ -374,12 +382,13 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.226.140.140:8880",
-      "type": "ss",
-      "server": "185.226.140.140",
-      "port": 8880,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.232.201:443",
+      "type": "vless",
+      "server": "185.143.232.201",
+      "port": 443,
+      "uuid": "16227db7-1914-4a97-bb6b-7bf98e6b525b",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.143.233.238:2086",
@@ -390,38 +399,11 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 193.151.135.21:44443",
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 89.44.242.222:29500",
       "type": "vless",
-      "server": "193.151.135.21",
-      "port": 44443,
-      "uuid": "53fff6cc-b4ec-43e8-ade5-e0c42972fc33",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.155.0:443",
-      "type": "vless",
-      "server": "62.60.155.0",
-      "port": 443,
-      "uuid": "1f4c983e-382c-d2fa-b2dc-7981f02b34de",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.232.201:443",
-      "type": "vless",
-      "server": "185.143.232.201",
-      "port": 443,
-      "uuid": "16227db7-1914-4a97-bb6b-7bf98e6b525b",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 88.135.43.117:249",
-      "type": "vless",
-      "server": "88.135.43.117",
-      "port": 249,
-      "uuid": "92e400bc-6590-442e-e40e-4deb818b894b",
+      "server": "89.44.242.222",
+      "port": 29500,
+      "uuid": "888a20e2-fc3f-4f52-973c-36a6386225b8",
       "tls": true,
       "flow": ""
     },
@@ -613,15 +595,6 @@
       "uuid": "3c674b63-9a37-4f9f-874a-339256e75f40",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.246.188:443",
-      "type": "vless",
-      "server": "62.60.246.188",
-      "port": 443,
-      "uuid": "405ec164-7923-4d76-8be5-7ae96e444f4e",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 87.107.164.202:51811",
@@ -1182,6 +1155,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.142:8080",
+      "type": "vless",
+      "server": "176.117.107.142",
+      "port": 8080,
+      "uuid": "486fccb7-2412-4a90-955f-fd0e314e7047",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 87.248.154.241:8080",
       "type": "ss",
       "server": "87.248.154.241",
@@ -1204,6 +1186,24 @@
       "server": "79.175.162.83",
       "port": 20525,
       "uuid": "a308604e-47e0-41b0-b4c4-4544608ffbeb",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.235:80",
+      "type": "vless",
+      "server": "185.143.233.235",
+      "port": 80,
+      "uuid": "22109ab6-bfdd-4062-ae1c-054c74353e39",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.234.235:80",
+      "type": "vless",
+      "server": "185.143.234.235",
+      "port": 80,
+      "uuid": "b8799fac-622a-4142-aab2-2aa862ad35f2",
       "tls": true,
       "flow": ""
     },
@@ -1280,15 +1280,6 @@
       "server": "31.14.123.220",
       "port": 49433,
       "uuid": "e0ff8a9b-dad3-4671-baf4-c8d466d1eb48",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.251.131:45656",
-      "type": "vless",
-      "server": "62.60.251.131",
-      "port": 45656,
-      "uuid": "d3d59da0-31a4-45da-bf9e-373c6ab140db",
       "tls": true,
       "flow": ""
     },
@@ -1469,15 +1460,6 @@
       "server": "193.151.132.227",
       "port": 443,
       "uuid": "838d4b8d-9f3e-491f-8238-2e818e2d365a",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.235:80",
-      "type": "vless",
-      "server": "185.143.233.235",
-      "port": 80,
-      "uuid": "8135074a-49d9-46da-b79d-b58d2b9dcb6a",
       "tls": true,
       "flow": ""
     },
@@ -1693,15 +1675,6 @@
       "server": "2.144.28.28",
       "port": 443,
       "uuid": "bc6c9172-07cc-47ff-91c7-e9e277539e77",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 213.176.112.136:5222",
-      "type": "vless",
-      "server": "213.176.112.136",
-      "port": 5222,
-      "uuid": "8d955d71-ed5d-4f4c-ae68-42d120f06861",
       "tls": true,
       "flow": ""
     },
@@ -2156,15 +2129,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.152.1:56328",
-      "type": "vless",
-      "server": "62.60.152.1",
-      "port": 56328,
-      "uuid": "ce230b9c-0531-40da-bc3f-f27a8e059db1",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 78.109.198.74:2035",
       "type": "vless",
       "server": "78.109.198.74",
@@ -2273,24 +2237,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.248.14:28485",
-      "type": "vless",
-      "server": "62.60.248.14",
-      "port": 28485,
-      "uuid": "031884db-e31b-4909-b83c-1dfbb84e7931",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.248.14:46395",
-      "type": "vless",
-      "server": "62.60.248.14",
-      "port": 46395,
-      "uuid": "2517d9b0-07a0-43a4-9ebd-ca172535be8d",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.83.112.145:443",
       "type": "vless",
       "server": "185.83.112.145",
@@ -2316,15 +2262,6 @@
       "uuid": "Telegram-Parsashonam-12",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.216.204:443",
-      "type": "vless",
-      "server": "62.60.216.204",
-      "port": 443,
-      "uuid": "fc1b3bda-b226-452a-8c5c-b0e36a1f8f88",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 95.38.233.174:443",
@@ -2561,11 +2498,64 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 81.12.33.93:32455",
+      "type": "vless",
+      "server": "81.12.33.93",
+      "port": 32455,
+      "uuid": "96926602-5aa5-45d1-8731-cf7ef576c641",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 212.16.92.154:443",
+      "type": "vless",
+      "server": "212.16.92.154",
+      "port": 443,
+      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 78.38.246.150:8446",
+      "type": "ss",
+      "server": "78.38.246.150",
+      "port": 8446,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.245.64.203:2095",
       "type": "vless",
       "server": "46.245.64.203",
       "port": 2095,
       "uuid": "c4ec4179-1d0b-41f5-ae98-fd46b1aa98e6",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2233",
+      "type": "vless",
+      "server": "46.38.142.48",
+      "port": 2233,
+      "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2091",
+      "type": "vless",
+      "server": "46.38.142.48",
+      "port": 2091,
+      "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 45.129.39.228:2234",
+      "type": "vless",
+      "server": "45.129.39.228",
+      "port": 2234,
+      "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
       "tls": true,
       "flow": ""
     },
@@ -2577,15 +2567,6 @@
       "uuid": "667016ca-f02e-4b5f-bfc3-3d8ed81e9bec",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 81.12.33.93:32455",
-      "type": "vless",
-      "server": "81.12.33.93",
-      "port": 32455,
-      "uuid": "96926602-5aa5-45d1-8731-cf7ef576c641",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 194.60.228.97:443",
@@ -2606,41 +2587,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.203:28687",
-      "type": "vless",
-      "server": "176.117.107.203",
-      "port": 28687,
-      "uuid": "5ca54660-3238-4e5a-a613-37acc3863014",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 212.16.92.154:443",
-      "type": "vless",
-      "server": "212.16.92.154",
-      "port": 443,
-      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 31.47.51.188:1234",
-      "type": "vless",
-      "server": "31.47.51.188",
-      "port": 1234,
-      "uuid": "07cd28ac-8940-27be-a2a5-1698eb72647a",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 78.38.246.150:8446",
-      "type": "ss",
-      "server": "78.38.246.150",
-      "port": 8446,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 194.32.214.50:31079",
       "type": "vless",
       "server": "194.32.214.50",
@@ -2659,37 +2605,10 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 45.129.39.228:2234",
-      "type": "vless",
-      "server": "45.129.39.228",
-      "port": 2234,
-      "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2021",
       "type": "vless",
       "server": "46.38.142.48",
       "port": 2021,
-      "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2091",
-      "type": "vless",
-      "server": "46.38.142.48",
-      "port": 2091,
-      "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2233",
-      "type": "vless",
-      "server": "46.38.142.48",
-      "port": 2233,
       "uuid": "7701c46c-c04f-4cd5-be9a-44dd264a1912",
       "tls": true,
       "flow": ""
@@ -2763,30 +2682,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 212.16.92.154:443",
-      "type": "ss",
-      "server": "212.16.92.154",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 176.117.107.240:443",
-      "type": "ss",
-      "server": "176.117.107.240",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 176.117.107.14:443",
-      "type": "ss",
-      "server": "176.117.107.14",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.26.32.147:58112",
       "type": "ss",
       "server": "185.26.32.147",
@@ -2799,14 +2694,6 @@
       "type": "ss",
       "server": "212.108.98.240",
       "port": 2096,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 194.60.228.97:443",
-      "type": "ss",
-      "server": "194.60.228.97",
-      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -3027,14 +2914,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 62.60.152.1:56328",
-      "type": "ss",
-      "server": "62.60.152.1",
-      "port": 56328,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 85.133.207.28:448",
       "type": "ss",
       "server": "85.133.207.28",
@@ -3080,7 +2959,7 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 89.44.242.222:29500",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 193.151.135.21:44443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 37.152.175.109:11842",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 109.122.251.86:20700",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.141.107.42:777",
@@ -3119,14 +2998,12 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 109.94.164.115:2070",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 85.133.244.214:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.5:80",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.240:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 37.32.22.35:9213",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.226.140.140:8880",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.143.233.238:2086",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 193.151.135.21:44443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.155.0:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.232.201:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 88.135.43.117:249",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 37.32.22.35:9213",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.232.201:443",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.143.233.238:2086",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 89.44.242.222:29500",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.143.234.238:2086",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - HYSTERIA2 81.12.32.46:2083",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VMESS 185.243.49.155:2096",
@@ -3151,7 +3028,6 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 85.133.200.32:4444",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.235.201:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.200:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.246.188:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 87.107.164.202:51811",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.14:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 94.184.37.243:18402",
@@ -3216,9 +3092,12 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.194.124:57725",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SOCKS 89.44.112.13:1100",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SOCKS 185.180.131.192:9999",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.142:8080",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 87.248.154.241:8080",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.245.72.5:21261",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 79.175.162.83:20525",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.235:80",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.234.235:80",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 94.184.42.18:8880",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.215.228.132:2044",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 5.160.198.244:443",
@@ -3228,7 +3107,6 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.234.235:8080",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 31.47.45.140:2096",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 31.14.123.220:49433",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.251.131:45656",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.234:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.233:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 95.156.236.207:1110",
@@ -3249,7 +3127,6 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 31.214.250.157:58606",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 85.133.201.58:2086",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 193.151.132.227:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.143.233.235:80",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.36.228.190:5053",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 79.175.129.65:27703",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.136.135.164:8086",
@@ -3274,7 +3151,6 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 194.110.24.28:1819",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 195.238.240.67:895",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 2.144.28.28:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 213.176.112.136:5222",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 45.82.136.188:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 5.160.144.164:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.219.25:2096",
@@ -3325,7 +3201,6 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.146.32:38820",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.146.47:28830",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.146.58:28820",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.152.1:56328",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 78.109.198.74:2035",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 78.109.198.74:2038",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 79.175.136.205:2096",
@@ -3338,12 +3213,9 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 94.182.131.101:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 95.38.163.77:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.141.167:35493",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.248.14:28485",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.248.14:46395",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.83.112.145:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 5.159.54.210:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 79.175.189.145:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.216.204:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 95.38.233.174:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 95.38.197.126:8080",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 94.139.180.31:1980",
@@ -3370,21 +3242,19 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 87.107.112.223:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 87.107.169.110:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 77.237.90.153:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.245.64.203:2095",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 87.248.149.50:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 81.12.33.93:32455",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 212.16.92.154:443",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 78.38.246.150:8446",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.245.64.203:2095",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2233",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2091",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 45.129.39.228:2234",
+        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 87.248.149.50:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 194.60.228.97:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 185.26.32.147:58112",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 176.117.107.203:28687",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 212.16.92.154:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 31.47.51.188:1234",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 78.38.246.150:8446",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 194.32.214.50:31079",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 212.108.98.240:2096",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 45.129.39.228:2234",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2021",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2091",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.142.48:2233",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 46.38.146.244:49194",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 62.60.166.65:80",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - VLESS 85.133.249.38:58128",
@@ -3393,12 +3263,8 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 194.32.214.50:31079",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 2.189.59.2:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 193.105.234.79:53078",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 212.16.92.154:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 176.117.107.240:443",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 176.117.107.14:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.26.32.147:58112",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 212.108.98.240:2096",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 194.60.228.97:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 87.248.149.50:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 94.183.171.3:41314",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 2.189.59.6:443",
@@ -3426,7 +3292,6 @@
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 193.151.155.94:30851",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 46.245.64.203:2095",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 185.143.233.22:80",
-        "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 62.60.152.1:56328",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 85.133.207.28:448",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 45.82.136.188:443",
         "\uD83C\uDDEE\uD83C\uDDF7 Iran - SS 77.237.90.153:443",
