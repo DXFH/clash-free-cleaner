@@ -8,32 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.103.164.69:8443",
-      "type": "vless",
-      "server": "185.103.164.69",
-      "port": 8443,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.86.230:48115",
-      "type": "vless",
-      "server": "138.124.86.230",
-      "port": 48115,
-      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 178.94.213.9:19999",
-      "type": "ss",
-      "server": "178.94.213.9",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 79.127.184.75:19999",
       "type": "ss",
       "server": "79.127.184.75",
@@ -48,6 +22,40 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.33:443",
+      "type": "trojan",
+      "server": "208.69.78.33",
+      "port": 443,
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.245:443",
+      "type": "trojan",
+      "server": "185.18.250.245",
+      "port": 443,
+      "password": "humanity",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 132.243.162.162:443",
+      "type": "vless",
+      "server": "132.243.162.162",
+      "port": 443,
+      "uuid": "b6bb120a-b681-43a4-a454-f9e2dcb435e2",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.86.230:48115",
+      "type": "vless",
+      "server": "138.124.86.230",
+      "port": 48115,
+      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 79.127.184.104:19999",
@@ -70,6 +78,14 @@
       "type": "ss",
       "server": "156.146.62.162",
       "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 178.94.213.9:19999",
+      "type": "ss",
+      "server": "178.94.213.9",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
@@ -177,6 +193,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.103.164.69:8443",
+      "type": "vless",
+      "server": "185.103.164.69",
+      "port": 8443,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 45.131.184.173:8443",
       "type": "vless",
       "server": "45.131.184.173",
@@ -186,29 +211,11 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.249.238:48207",
-      "type": "vless",
-      "server": "138.124.249.238",
-      "port": 48207,
-      "uuid": "784c9548-434a-4412-979f-08f73f2c61c4",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.244.77:8443",
       "type": "vless",
       "server": "138.124.244.77",
       "port": 8443,
       "uuid": "8787dd0a-095a-414e-804f-a7d16a1ae166",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 194.87.242.41:443",
-      "type": "vless",
-      "server": "194.87.242.41",
-      "port": 443,
-      "uuid": "89f55644-6d2c-4e65-8cab-ff72f2d78746",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -249,29 +256,11 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 132.243.162.162:443",
-      "type": "vless",
-      "server": "132.243.162.162",
-      "port": 443,
-      "uuid": "b6bb120a-b681-43a4-a454-f9e2dcb435e2",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 85.208.69.43:33055",
       "type": "vless",
       "server": "85.208.69.43",
       "port": 33055,
       "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 208.69.78.217:2053",
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
       "tls": true,
       "flow": ""
     },
@@ -285,6 +274,33 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 208.69.78.217:2053",
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 151.145.192.109:443",
+      "type": "vless",
+      "server": "151.145.192.109",
+      "port": 443,
+      "uuid": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 91.92.155.128:443",
+      "type": "vless",
+      "server": "91.92.155.128",
+      "port": 443,
+      "uuid": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 194.147.173.117:443",
       "type": "vless",
       "server": "194.147.173.117",
@@ -294,18 +310,10 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.86.230:48115",
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 193.124.94.101:443",
       "type": "ss",
-      "server": "138.124.86.230",
-      "port": 48115,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 212.237.210.158:989",
-      "type": "ss",
-      "server": "212.237.210.158",
-      "port": 989,
+      "server": "193.124.94.101",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -318,18 +326,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.37.196:443",
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 212.237.210.158:989",
       "type": "ss",
-      "server": "138.124.37.196",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 193.124.94.101:443",
-      "type": "ss",
-      "server": "193.124.94.101",
-      "port": 443,
+      "server": "212.237.210.158",
+      "port": 989,
       "cipher": "auto",
       "password": ""
     },
@@ -338,6 +338,14 @@
       "type": "ss",
       "server": "132.243.175.144",
       "port": 8388,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.86.230:48115",
+      "type": "ss",
+      "server": "138.124.86.230",
+      "port": 48115,
       "cipher": "auto",
       "password": ""
     },
@@ -356,6 +364,23 @@
       "port": 33055,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.37.196:443",
+      "type": "ss",
+      "server": "138.124.37.196",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.249.238:48207",
+      "type": "vless",
+      "server": "138.124.249.238",
+      "port": 48207,
+      "uuid": "784c9548-434a-4412-979f-08f73f2c61c4",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 195.15.215.198:5555",
@@ -390,14 +415,6 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.33:443",
-      "type": "trojan",
-      "server": "208.69.78.33",
-      "port": 443,
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "tls": true
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.117:443",
       "type": "trojan",
       "server": "185.18.250.117",
@@ -411,14 +428,6 @@
       "server": "91.192.102.92",
       "port": 443,
       "password": "8d047125-8467-4724-bb62-ef64405dca78",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.245:443",
-      "type": "trojan",
-      "server": "185.18.250.245",
-      "port": 443,
-      "password": "humanity",
       "tls": true
     },
     {
@@ -845,13 +854,13 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 78.108.56.87:443",
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.195.69.119:2053",
       "type": "vless",
-      "server": "78.108.56.87",
-      "port": 443,
-      "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+      "server": "185.195.69.119",
+      "port": 2053,
+      "uuid": "c7e9c591-2764-423a-afca-efbd010fd396",
       "tls": true,
-      "flow": "xtls-rprx-vision"
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.80.29:443",
@@ -870,15 +879,6 @@
       "uuid": "8b62732c-0d4a-4f8f-80cf-f9d30de33b62",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.227.149.123:443",
-      "type": "vless",
-      "server": "185.227.149.123",
-      "port": 443,
-      "uuid": "7c3f08c8-7b3b-4028-91d8-378a18c2b62a",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 83.228.230.226:2087",
@@ -921,6 +921,15 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.227.149.123:443",
+      "type": "vless",
+      "server": "185.227.149.123",
+      "port": 443,
+      "uuid": "7c3f08c8-7b3b-4028-91d8-378a18c2b62a",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.9.108:443",
       "type": "vless",
       "server": "138.124.9.108",
@@ -939,6 +948,14 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 45.90.59.15:443",
+      "type": "ss",
+      "server": "45.90.59.15",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 143.246.202.102:8010",
       "type": "ss",
       "server": "143.246.202.102",
@@ -947,10 +964,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 185.103.164.69:8010",
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 185.103.164.69:8443",
       "type": "ss",
       "server": "185.103.164.69",
-      "port": 8010,
+      "port": 8443,
       "cipher": "auto",
       "password": ""
     },
@@ -987,6 +1004,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 132.243.162.162:443",
+      "type": "ss",
+      "server": "132.243.162.162",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.9.108:443",
       "type": "ss",
       "server": "138.124.9.108",
@@ -1007,14 +1032,6 @@
       "type": "ss",
       "server": "194.154.29.139",
       "port": 8443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 78.108.56.87:443",
-      "type": "ss",
-      "server": "78.108.56.87",
-      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -1040,14 +1057,16 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.103.164.69:8443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.86.230:48115",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 178.94.213.9:19999",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 79.127.184.75:19999",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 23.166.88.127:19999",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.33:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.245:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 132.243.162.162:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.86.230:48115",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 79.127.184.104:19999",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 208.69.78.133:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 156.146.62.162:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 178.94.213.9:19999",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 23.166.88.189:19999",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.158:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 37.156.46.29:2053",
@@ -1060,39 +1079,38 @@
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 45.90.59.15:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 143.246.202.102:8010",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.103.164.69:8010",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.103.164.69:8443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 45.131.184.173:8443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.249.238:48207",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.244.77:8443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 194.87.242.41:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 193.124.94.101:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.37.196:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 179.43.187.67:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 31.76.107.12:8443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 132.243.162.162:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 85.208.69.43:33055",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 208.69.78.217:2053",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.37.18:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 208.69.78.217:2053",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 151.145.192.109:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 91.92.155.128:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 194.147.173.117:443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.86.230:48115",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 212.237.210.158:989",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 37.120.213.230:50004",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.37.196:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 193.124.94.101:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 37.120.213.230:50004",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 212.237.210.158:989",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 132.243.175.144:8388",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.86.230:48115",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 45.131.184.173:8443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 85.208.69.43:33055",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.37.196:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - HYSTERIA2 208.69.78.217:21154",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - HY2 45.155.76.159:4380",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - HY2 45.155.76.171:4380",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - HY2 45.155.76.197:4380",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.249.238:48207",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 195.15.215.198:5555",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.67.26:25572",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.208:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.29:443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 208.69.78.33:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.117:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 91.192.102.92:443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.245:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.252:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 185.18.250.195:2096",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 83.228.225.98:24472",
@@ -1142,27 +1160,28 @@
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 37.156.45.60:1726",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 83.228.231.182:8118",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 146.70.26.156:1080",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 78.108.56.87:443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.195.69.119:2053",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.80.29:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 37.156.40.244:2082",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.227.149.123:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 83.228.230.226:2087",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 83.228.235.99:19289",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 38.180.162.98:14821",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 86.106.84.198:13265",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 45.95.232.236:4248",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 185.227.149.123:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 138.124.9.108:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - VLESS 194.154.29.139:8443",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 45.90.59.15:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 143.246.202.102:8010",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 185.103.164.69:8010",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 185.103.164.69:8443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 131.123.34.42:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 185.227.149.123:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.98.219:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 82.22.36.16:2053",
+        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 132.243.162.162:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.9.108:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 208.69.78.217:2053",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 194.154.29.139:8443",
-        "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 78.108.56.87:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - SS 138.124.37.18:443",
         "\uD83C\uDDE8\uD83C\uDDED Switzerland - TROJAN 195.15.202.111:4455"
       ],
