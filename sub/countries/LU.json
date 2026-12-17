@@ -16,6 +16,15 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 158.173.198.7:52014",
+      "type": "vless",
+      "server": "158.173.198.7",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - TROJAN 188.42.145.180:443",
       "type": "trojan",
       "server": "188.42.145.180",
@@ -33,13 +42,23 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 158.173.198.7:52014",
+      "name": "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 158.173.198.16:52014",
       "type": "vless",
-      "server": "158.173.198.7",
+      "server": "158.173.198.16",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VMESS 158.173.198.8:1270",
+      "type": "vmess",
+      "server": "158.173.198.8",
+      "port": 1270,
+      "uuid": "",
+      "alterId": 0,
+      "cipher": "auto",
+      "tls": true
     },
     {
       "name": "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - TROJAN 188.42.88.144:2053",
@@ -430,9 +449,11 @@
       "type": "url-test",
       "proxies": [
         "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - SS 92.38.163.53:989",
+        "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 158.173.198.7:52014",
         "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - TROJAN 188.42.145.180:443",
         "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 85.234.84.227:443",
-        "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 158.173.198.7:52014",
+        "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 158.173.198.16:52014",
+        "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VMESS 158.173.198.8:1270",
         "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - TROJAN 188.42.88.144:2053",
         "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - SS 185.153.151.164:40093",
         "\uD83C\uDDF1\uD83C\uDDFA Luxembourg - VLESS 188.42.89.222:8443",
