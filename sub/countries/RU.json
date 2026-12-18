@@ -8,37 +8,38 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.231.205.99:8880",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 45.88.148.234:28443",
+      "type": "trojan",
+      "server": "45.88.148.234",
+      "port": 28443,
+      "password": "750a29bf-0a40-437f-b120-38de74ae7eaf",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 31.172.67.43:443",
+      "type": "ss",
+      "server": "31.172.67.43",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 136.234.9.12:52915",
       "type": "vless",
-      "server": "185.231.205.99",
-      "port": 8880,
-      "uuid": "df0680ca-e43c-498d-ed86-8e196eedd012",
+      "server": "136.234.9.12",
+      "port": 52915,
+      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9043",
-      "type": "ss",
-      "server": "45.89.52.66",
-      "port": 9043,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 45.88.148.237:28443",
-      "type": "trojan",
-      "server": "45.88.148.237",
-      "port": 28443,
-      "password": "a1b16d10-4f43-4dd9-8c4f-52065b2b0910",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 90.156.228.141:46717",
-      "type": "ss",
-      "server": "90.156.228.141",
-      "port": 46717,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.8.146.172:443",
+      "type": "vless",
+      "server": "45.8.146.172",
+      "port": 443,
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9042",
@@ -47,65 +48,6 @@
       "port": 9042,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.181.171.2:443",
-      "type": "vless",
-      "server": "5.181.171.2",
-      "port": 443,
-      "uuid": "a87bf8a2-17a4-3054-b51e-876b5f1d0f24",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 146.185.198.44:444",
-      "type": "ss",
-      "server": "146.185.198.44",
-      "port": 444,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 80.249.131.7:443",
-      "type": "vless",
-      "server": "80.249.131.7",
-      "port": 443,
-      "uuid": "d4e4c02a-d969-47a6-ba0f-3d433fdac206",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 91.207.183.63:15720",
-      "type": "ss",
-      "server": "91.207.183.63",
-      "port": 15720,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9037",
-      "type": "ss",
-      "server": "45.89.52.66",
-      "port": 9037,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 194.156.99.39:443",
-      "type": "trojan",
-      "server": "194.156.99.39",
-      "port": 443,
-      "password": "xxoo",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.216:443",
-      "type": "vless",
-      "server": "45.92.143.216",
-      "port": 443,
-      "uuid": "fcf9aaf8-927c-4408-ad60-7ac85465600d",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9031",
@@ -123,14 +65,6 @@
       "uuid": "1a6fe500-59da-4598-8576-256f06765ffb",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 185.221.153.52:444",
-      "type": "ss",
-      "server": "185.221.153.52",
-      "port": 444,
-      "cipher": "auto",
-      "password": ""
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 130.49.189.158:43558",
@@ -739,15 +673,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.8.146.172:443",
-      "type": "vless",
-      "server": "45.8.146.172",
-      "port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 80.66.78.227:443",
       "type": "vless",
       "server": "80.66.78.227",
@@ -809,15 +734,6 @@
       "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 136.234.9.12:52915",
-      "type": "vless",
-      "server": "136.234.9.12",
-      "port": 52915,
-      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 95.129.234.113:8443",
@@ -942,6 +858,15 @@
       "server": "83.141.92.168",
       "port": 443,
       "uuid": "a7595994-695d-484e-bfcb-e9fbb73cfa39",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.181.171.2:443",
+      "type": "vless",
+      "server": "5.181.171.2",
+      "port": 443,
+      "uuid": "a87bf8a2-17a4-3054-b51e-876b5f1d0f24",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -1207,6 +1132,15 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.216:443",
+      "type": "vless",
+      "server": "45.92.143.216",
+      "port": 443,
+      "uuid": "fcf9aaf8-927c-4408-ad60-7ac85465600d",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 193.160.140.99:443",
       "type": "vless",
       "server": "193.160.140.99",
@@ -1387,56 +1321,29 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 91.132.190.191:443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.225.84.213:443",
       "type": "vless",
-      "server": "91.132.190.191",
+      "server": "188.225.84.213",
       "port": 443,
-      "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
+      "uuid": "f8932324-a733-43de-8e73-969c95747334",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.61:443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.178.208.167:443",
       "type": "vless",
-      "server": "178.170.177.61",
+      "server": "185.178.208.167",
       "port": 443,
-      "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
+      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 109.122.198.64:443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.225.27.89:443",
       "type": "vless",
-      "server": "109.122.198.64",
+      "server": "188.225.27.89",
       "port": 443,
-      "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.115.15:443",
-      "type": "vless",
-      "server": "189.74.115.15",
-      "port": 443,
-      "uuid": "a73862da-f60c-43cb-8ce9-741ab9c709ad",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.132.176.92:2055",
-      "type": "vless",
-      "server": "45.132.176.92",
-      "port": 2055,
-      "uuid": "3721a581-102b-474c-a54b-d3111c03210c",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.131.41.209:443",
-      "type": "vless",
-      "server": "45.131.41.209",
-      "port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "uuid": "f13e6c02-b466-4ff5-a374-b10fd906236d",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -1450,65 +1357,11 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 31.76.34.76:3333",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 109.122.198.64:443",
       "type": "vless",
-      "server": "31.76.34.76",
-      "port": 3333,
-      "uuid": "4fd63e62-0354-4027-a5d7-dae3e7670e1a",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.130.233.135:8501",
-      "type": "vless",
-      "server": "188.130.233.135",
-      "port": 8501,
-      "uuid": "6af93624-e25e-4ce7-aade-f94296a61232",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.10.205.225:8503",
-      "type": "vless",
-      "server": "195.10.205.225",
-      "port": 8503,
-      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.238:443",
-      "type": "vless",
-      "server": "178.170.177.238",
+      "server": "109.122.198.64",
       "port": 443,
       "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 78.159.240.148:2083",
-      "type": "vless",
-      "server": "78.159.240.148",
-      "port": 2083,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.113.106.211:20115",
-      "type": "vless",
-      "server": "194.113.106.211",
-      "port": 20115,
-      "uuid": "541b03bd-360c-4b0b-84be-0f49aa25ed4c",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.133.149.216:443",
-      "type": "vless",
-      "server": "45.133.149.216",
-      "port": 443,
-      "uuid": "a083b3b6-40b2-4e56-9a3d-dec544126d22",
       "tls": true,
       "flow": ""
     },
@@ -1522,11 +1375,20 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.128.131.4:443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.61:443",
       "type": "vless",
-      "server": "45.128.131.4",
+      "server": "178.170.177.61",
       "port": 443,
-      "uuid": "a73862da-f60c-43cb-8ce9-741ab9c709ad",
+      "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.130.233.135:8501",
+      "type": "vless",
+      "server": "188.130.233.135",
+      "port": 8501,
+      "uuid": "6af93624-e25e-4ce7-aade-f94296a61232",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -1536,6 +1398,105 @@
       "server": "185.229.9.177",
       "port": 49094,
       "uuid": "c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.238:443",
+      "type": "vless",
+      "server": "178.170.177.238",
+      "port": 443,
+      "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.131.41.209:443",
+      "type": "vless",
+      "server": "45.131.41.209",
+      "port": 443,
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 31.76.34.76:3333",
+      "type": "vless",
+      "server": "31.76.34.76",
+      "port": 3333,
+      "uuid": "4fd63e62-0354-4027-a5d7-dae3e7670e1a",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.113.106.211:20115",
+      "type": "vless",
+      "server": "194.113.106.211",
+      "port": 20115,
+      "uuid": "9900b5a6-b584-433b-80f9-6fb63cf28a1d",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 78.159.240.148:2083",
+      "type": "vless",
+      "server": "78.159.240.148",
+      "port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.128.131.4:443",
+      "type": "vless",
+      "server": "45.128.131.4",
+      "port": 443,
+      "uuid": "a73862da-f60c-43cb-8ce9-741ab9c709ad",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 168.113.128.68:20107",
+      "type": "vless",
+      "server": "168.113.128.68",
+      "port": 20107,
+      "uuid": "060f8355-652d-400f-953d-b7d41abdc9fc",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.133.149.216:443",
+      "type": "vless",
+      "server": "45.133.149.216",
+      "port": 443,
+      "uuid": "a083b3b6-40b2-4e56-9a3d-dec544126d22",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.132.176.92:2055",
+      "type": "vless",
+      "server": "45.132.176.92",
+      "port": 2055,
+      "uuid": "3721a581-102b-474c-a54b-d3111c03210c",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.115.15:443",
+      "type": "vless",
+      "server": "189.74.115.15",
+      "port": 443,
+      "uuid": "a73862da-f60c-43cb-8ce9-741ab9c709ad",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.10.205.225:8503",
+      "type": "vless",
+      "server": "195.10.205.225",
+      "port": 8503,
+      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -1737,6 +1698,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 80.249.131.7:443",
+      "type": "vless",
+      "server": "80.249.131.7",
+      "port": 443,
+      "uuid": "d4e4c02a-d969-47a6-ba0f-3d433fdac206",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.208.65.195:443",
       "type": "vless",
       "server": "195.208.65.195",
@@ -1746,11 +1716,29 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 91.132.190.191:443",
+      "type": "vless",
+      "server": "91.132.190.191",
+      "port": 443,
+      "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.178.208.176:443",
       "type": "vless",
       "server": "185.178.208.176",
       "port": 443,
       "uuid": "4bdb673a-56ba-43d3-a9b9-ef5aef990644",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.231.205.99:8880",
+      "type": "vless",
+      "server": "185.231.205.99",
+      "port": 8880,
+      "uuid": "df0680ca-e43c-498d-ed86-8e196eedd012",
       "tls": true,
       "flow": ""
     },
@@ -2075,15 +2063,6 @@
       "alterId": 0,
       "cipher": "auto",
       "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.66.15.135:7443",
-      "type": "vless",
-      "server": "45.66.15.135",
-      "port": 7443,
-      "uuid": "e73509dc-32b0-4832-b1d8-790932ac1a74",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 159.194.229.179:443",
@@ -4922,15 +4901,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.225.84.213:443",
-      "type": "vless",
-      "server": "188.225.84.213",
-      "port": 443,
-      "uuid": "cc3fa73b-9971-4743-8990-d66ab5acf365",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.247.185.6:5443",
       "type": "vless",
       "server": "185.247.185.6",
@@ -5515,21 +5485,61 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9040",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9043",
       "type": "ss",
       "server": "45.89.52.66",
-      "port": 9040,
+      "port": 9043,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 200.165.234.62:4100",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 90.156.228.141:46717",
+      "type": "ss",
+      "server": "90.156.228.141",
+      "port": 46717,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 146.185.198.44:444",
+      "type": "ss",
+      "server": "146.185.198.44",
+      "port": 444,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 91.207.183.63:15720",
+      "type": "ss",
+      "server": "91.207.183.63",
+      "port": 15720,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9037",
+      "type": "ss",
+      "server": "45.89.52.66",
+      "port": 9037,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 185.221.153.52:444",
+      "type": "ss",
+      "server": "185.221.153.52",
+      "port": 444,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.188.72.87:443",
       "type": "vless",
-      "server": "200.165.234.62",
-      "port": 4100,
-      "uuid": "5383fb97-1178-4709-9a25-b767b743e911",
+      "server": "5.188.72.87",
+      "port": 443,
+      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 85.234.114.53:22231",
@@ -5645,6 +5655,14 @@
       "type": "ss",
       "server": "45.89.52.66",
       "port": 9065,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9040",
+      "type": "ss",
+      "server": "45.89.52.66",
+      "port": 9040,
       "cipher": "auto",
       "password": ""
     },
@@ -5833,11 +5851,11 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.114.86:443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 72.56.8.47:443",
       "type": "vless",
-      "server": "189.74.114.86",
+      "server": "72.56.8.47",
       "port": 443,
-      "uuid": "032263ca-0978-481b-9b44-7f108a819340",
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": true,
       "flow": ""
     },
@@ -5851,13 +5869,13 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 138.16.160.132:443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.192:8443",
       "type": "vless",
-      "server": "138.16.160.132",
-      "port": 443,
-      "uuid": "Fluffy_VPN-IrUwcGXw",
+      "server": "45.92.143.192",
+      "port": 8443,
+      "uuid": "73615e21-4571-447d-99ad-9c1f4d087578",
       "tls": true,
-      "flow": "xtls-rprx-vision"
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.176.128.203:443",
@@ -5865,15 +5883,6 @@
       "server": "178.176.128.203",
       "port": 443,
       "uuid": "55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 153.76.163.152:8443",
-      "type": "vless",
-      "server": "153.76.163.152",
-      "port": 8443,
-      "uuid": "09fac2a1-ce96-4a29-839f-1c4ece183ae0",
       "tls": true,
       "flow": ""
     },
@@ -5887,21 +5896,13 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.192:8443",
+      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 153.76.163.152:8443",
       "type": "vless",
-      "server": "45.92.143.192",
+      "server": "153.76.163.152",
       "port": 8443,
-      "uuid": "73615e21-4571-447d-99ad-9c1f4d087578",
+      "uuid": "09fac2a1-ce96-4a29-839f-1c4ece183ae0",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 31.172.67.43:443",
-      "type": "ss",
-      "server": "31.172.67.43",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 46.17.40.234:7018",
@@ -6827,15 +6828,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 72.56.8.47:443",
-      "type": "vless",
-      "server": "72.56.8.47",
-      "port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 109.248.222.112:443",
       "type": "vless",
       "server": "109.248.222.112",
@@ -7246,15 +7238,6 @@
       "server": "89.169.2.136",
       "port": 443,
       "uuid": "1547ed3d-3bb7-4153-afdc-8eb3e9373c84",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 168.113.128.68:20107",
-      "type": "vless",
-      "server": "168.113.128.68",
-      "port": 20107,
-      "uuid": "060f8355-652d-400f-953d-b7d41abdc9fc",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -9302,21 +9285,13 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.231.205.99:8880",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9043",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 45.88.148.237:28443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 90.156.228.141:46717",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 45.88.148.234:28443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 31.172.67.43:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 136.234.9.12:52915",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.8.146.172:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9042",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.181.171.2:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 146.185.198.44:444",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 80.249.131.7:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 91.207.183.63:15720",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9037",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 194.156.99.39:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.216:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9031",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 212.41.11.152:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 185.221.153.52:444",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - HYSTERIA2 201.24.112.77:500",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 130.49.189.158:43558",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 5.8.1.2:6",
@@ -9386,7 +9361,6 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.174.139.241:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 147.45.46.157:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.55.239.195:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.8.146.172:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 80.66.78.227:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 92.63.189.39:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 31.76.34.146:443",
@@ -9394,7 +9368,6 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.55.239.233:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 95.129.236.252:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.130.139.13:8506",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 136.234.9.12:52915",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 95.129.234.113:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.15.179.54:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.151.71.147:443",
@@ -9409,6 +9382,7 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.146.131.154:8452",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.130.209.227:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 83.141.92.168:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.181.171.2:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 87.242.95.122:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 82.202.180.133:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 193.233.199.233:8443",
@@ -9438,6 +9412,7 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.129.215.87:40443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.130.46.77:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 136.234.20.131:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.216:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 193.160.140.99:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 87.242.94.43:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.55.245.93:443",
@@ -9458,24 +9433,29 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 91.224.87.22:9882",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 83.147.246.153:4100",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 147.45.226.155:8443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 91.132.190.191:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - HYSTERIA2 188.225.38.181:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.225.84.213:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - HYSTERIA2 91.196.32.163:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.61:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 109.122.198.64:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.115.15:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.132.176.92:2055",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.131.41.209:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.178.208.167:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.225.27.89:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - HYSTERIA2 188.225.39.176:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.117.18:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 31.76.34.76:3333",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.130.233.135:8501",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.10.205.225:8503",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.238:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 78.159.240.148:2083",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.113.106.211:20115",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.133.149.216:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 109.122.198.64:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.116.19:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.128.131.4:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.61:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.130.233.135:8501",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.229.9.177:49094",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.170.177.238:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.131.41.209:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 31.76.34.76:3333",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 194.113.106.211:20115",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 78.159.240.148:2083",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.128.131.4:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 168.113.128.68:20107",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.133.149.216:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.132.176.92:2055",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.115.15:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.10.205.225:8503",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 194.116.173.21:9038",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 176.108.245.71:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 185.86.147.158:443",
@@ -9499,8 +9479,11 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.71.67.212:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.148.106.56:2087",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.159.248.125:8880",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 80.249.131.7:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.208.65.195:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 91.132.190.191:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.178.208.176:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.231.205.99:8880",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 195.209.88.182:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 92.38.139.95:50005",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.159.248.125:8880",
@@ -9579,7 +9562,6 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VMESS 45.8.211.24:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VMESS 141.98.169.24:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VMESS 185.148.104.245:80",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.66.15.135:7443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 159.194.229.179:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SOCKS5 194.87.103.161:1080",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.144.31.24:443",
@@ -9905,7 +9887,6 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.151.137.196:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 46.8.220.11:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 95.215.108.39:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 188.225.84.213:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.247.185.6:5443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 217.16.20.193:9443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 193.93.194.120:443",
@@ -9971,10 +9952,14 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.67.215.117:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 185.148.104.13:80",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.67.215.117:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9040",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9043",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 90.156.228.141:46717",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 146.185.198.44:444",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 91.207.183.63:15720",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9037",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 185.221.153.52:444",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - HYSTERIA2 188.225.83.219:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - HYSTERIA2 188.225.38.181:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 200.165.234.62:4100",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 5.188.72.87:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - HY2 188.225.38.181:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - HY2 188.225.39.176:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 85.234.114.53:22231",
@@ -9991,6 +9976,7 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9001",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9005",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9065",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.89.52.66:9040",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 62.113.115.180:21309",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 80.92.204.106:9005",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 80.92.204.106:9006",
@@ -10014,14 +10000,12 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 80.92.204.106:9097",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 80.92.204.106:9098",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 45.15.157.199:45346",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 189.74.114.86:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 72.56.8.47:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 193.160.208.79:25566",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 138.16.160.132:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.176.128.203:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 153.76.163.152:8443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 212.233.90.107:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.92.143.192:8443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 31.172.67.43:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 178.176.128.203:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 212.233.90.107:443",
+        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 153.76.163.152:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 46.17.40.234:7018",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 145.249.109.121:25512",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - SS 90.156.203.62:5112",
@@ -10127,7 +10111,6 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 78.159.246.34:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.15.186.234:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 168.113.137.79:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 72.56.8.47:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 109.248.222.112:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 31.76.34.76:9443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 45.91.8.183:55551",
@@ -10174,7 +10157,6 @@
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 147.45.221.225:443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 176.125.240.190:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 89.169.2.136:443",
-        "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 168.113.128.68:20107",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - VLESS 165.231.157.126:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 159.194.246.98:8443",
         "\uD83C\uDDF7\uD83C\uDDFA Russia - TROJAN 145.249.109.128:9443",
