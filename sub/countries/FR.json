@@ -8,6 +8,15 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22222",
+      "type": "vless",
+      "server": "13.38.165.215",
+      "port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 15.237.50.200:22222",
       "type": "trojan",
       "server": "15.237.50.200",
@@ -16,28 +25,13 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.110:19999",
-      "type": "ss",
-      "server": "38.109.228.110",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:443",
-      "type": "ss",
-      "server": "195.154.200.150",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.22:19999",
-      "type": "ss",
-      "server": "167.17.64.22",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 62.210.91.10:23576",
+      "type": "vless",
+      "server": "62.210.91.10",
+      "port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 62.210.91.2:23576",
@@ -49,82 +43,123 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.160:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.91.11.29:80",
+      "type": "trojan",
+      "server": "51.91.11.29",
+      "port": 80,
+      "password": "e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.68.139:443",
       "type": "ss",
-      "server": "162.19.59.160",
+      "server": "161.97.68.139",
       "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.180.202.29:22222",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 62.210.254.72:28443",
       "type": "trojan",
-      "server": "35.180.202.29",
+      "server": "62.210.254.72",
+      "port": 28443,
+      "password": "750a29bf-0a40-437f-b120-38de74ae7eaf",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.110:19999",
+      "type": "ss",
+      "server": "38.109.228.110",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.25:52014",
+      "type": "vless",
+      "server": "178.92.58.25",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 79.127.169.139:52014",
+      "type": "vless",
+      "server": "79.127.169.139",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:5500",
+      "type": "ss",
+      "server": "149.202.82.172",
+      "port": 5500,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.38.99.96:443",
+      "type": "trojan",
+      "server": "51.38.99.96",
+      "port": 443,
+      "password": "b8808043-6566-4923-9195-e66bfb553d57",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.180.36.215:22222",
+      "type": "trojan",
+      "server": "35.180.36.215",
       "port": 22222,
       "password": "telegram-id-privatevpns",
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22224",
-      "type": "vless",
-      "server": "13.36.231.1",
-      "port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 92.243.27.51:9802",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.144:19999",
       "type": "ss",
-      "server": "92.243.27.51",
-      "port": 9802,
+      "server": "38.109.228.144",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.178.87.37:810",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.161:443",
       "type": "ss",
-      "server": "51.178.87.37",
-      "port": 810,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.195.219.173:443",
-      "type": "trojan",
-      "server": "51.195.219.173",
+      "server": "162.19.59.161",
       "port": 443,
-      "password": "0f5e6d9a-49af-4bc0-b04b-503102382144",
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 15.236.122.160:22222",
+      "type": "trojan",
+      "server": "15.236.122.160",
+      "port": 22222,
+      "password": "telegram-id-privatevpns",
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.175:19999",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 135.125.244.103:989",
       "type": "ss",
-      "server": "167.17.64.175",
-      "port": 19999,
+      "server": "135.125.244.103",
+      "port": 989,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.162:19999",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.165:443",
       "type": "ss",
-      "server": "38.109.228.162",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.162:443",
-      "type": "ss",
-      "server": "162.19.59.162",
+      "server": "162.19.59.165",
       "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.22:19999",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.87:19999",
       "type": "ss",
-      "server": "23.162.152.22",
+      "server": "167.17.64.87",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -139,129 +174,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 62.210.91.10:23576",
-      "type": "vless",
-      "server": "62.210.91.10",
-      "port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 38.60.136.156:443",
-      "type": "trojan",
-      "server": "38.60.136.156",
-      "port": 443,
-      "password": "hCunaKqdEJDBO\u002B3jCrJUSMevXOw9Q_r4Ey",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 141.95.61.209:1145",
-      "type": "trojan",
-      "server": "141.95.61.209",
-      "port": 1145,
-      "password": "4f2c305b-9a03-4493-b3e4-2dff2f1af8c9",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 176.31.83.90:443",
-      "type": "trojan",
-      "server": "176.31.83.90",
-      "port": 443,
-      "password": "origin",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.70.158.111:443",
-      "type": "trojan",
-      "server": "146.70.158.111",
-      "port": 443,
-      "password": "db19fc68-c027-4641-a8eb-eed3e1065c8a",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22223",
-      "type": "vless",
-      "server": "13.36.231.1",
-      "port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.161:443",
-      "type": "ss",
-      "server": "162.19.59.161",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8009",
-      "type": "ss",
-      "server": "149.202.82.172",
-      "port": 8009,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 15.236.122.160:22222",
-      "type": "trojan",
-      "server": "15.236.122.160",
-      "port": 22222,
-      "password": "telegram-id-privatevpns",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.66.81:443",
-      "type": "ss",
-      "server": "161.97.66.81",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.19.230.241:443",
-      "type": "trojan",
-      "server": "146.19.230.241",
-      "port": 443,
-      "password": "xxoo",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:6697",
-      "type": "ss",
-      "server": "149.202.82.172",
-      "port": 6697,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 79.127.169.139:52014",
-      "type": "vless",
-      "server": "79.127.169.139",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:2376",
-      "type": "ss",
-      "server": "195.154.200.150",
-      "port": 2376,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.210:19999",
-      "type": "ss",
-      "server": "38.109.228.210",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8008",
       "type": "ss",
       "server": "149.202.82.172",
@@ -270,18 +182,26 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 163.172.110.153:809",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.70.158.111:443",
+      "type": "trojan",
+      "server": "146.70.158.111",
+      "port": 443,
+      "password": "11ae0edd-2f63-4495-8683-037abbda9986",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.18.244.2:443",
       "type": "ss",
-      "server": "163.172.110.153",
-      "port": 809,
+      "server": "178.18.244.2",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.87:19999",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8119",
       "type": "ss",
-      "server": "167.17.64.87",
-      "port": 19999,
+      "server": "149.202.82.172",
+      "port": 8119,
       "cipher": "auto",
       "password": ""
     },
@@ -294,25 +214,25 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.144:19999",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.162:19999",
       "type": "ss",
-      "server": "38.109.228.144",
+      "server": "38.109.228.162",
       "port": 19999,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.44.167.32:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.210:19999",
       "type": "ss",
-      "server": "51.44.167.32",
-      "port": 443,
+      "server": "38.109.228.210",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.245:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.30.148:443",
       "type": "ss",
-      "server": "23.162.152.245",
+      "server": "13.38.30.148",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -345,6 +265,14 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 35.181.49.158:443",
       "type": "ss",
       "server": "35.181.49.158",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.44.167.32:443",
+      "type": "ss",
+      "server": "51.44.167.32",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -385,6 +313,14 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.77.58:443",
       "type": "ss",
       "server": "13.38.77.58",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.82.101:443",
+      "type": "ss",
+      "server": "13.38.82.101",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -526,6 +462,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.245:443",
+      "type": "ss",
+      "server": "23.162.152.245",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 54.36.174.140:443",
       "type": "ss",
       "server": "54.36.174.140",
@@ -550,26 +494,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.57.108.24:154",
-      "type": "ss",
-      "server": "31.57.108.24",
-      "port": 154,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 45.152.167.40:42",
       "type": "ss",
       "server": "45.152.167.40",
       "port": 42,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 45.152.167.40:43",
-      "type": "ss",
-      "server": "45.152.167.40",
-      "port": 43,
       "cipher": "auto",
       "password": ""
     },
@@ -622,6 +550,30 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.28.118:19999",
+      "type": "ss",
+      "server": "162.19.28.118",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.175:19999",
+      "type": "ss",
+      "server": "167.17.64.175",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.22:19999",
+      "type": "ss",
+      "server": "167.17.64.22",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.27:19999",
       "type": "ss",
       "server": "167.17.64.27",
@@ -638,9 +590,33 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.93.91.9:19999",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.27:19999",
       "type": "ss",
-      "server": "178.93.91.9",
+      "server": "178.92.58.27",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.45:19999",
+      "type": "ss",
+      "server": "178.92.58.45",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.9:19999",
+      "type": "ss",
+      "server": "178.92.58.9",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.22:19999",
+      "type": "ss",
+      "server": "23.162.152.22",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -649,6 +625,14 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 79.137.99.183:19999",
       "type": "ss",
       "server": "79.137.99.183",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.53:19999",
+      "type": "ss",
+      "server": "38.109.228.53",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -696,13 +680,13 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 213.199.57.127:2087",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 95.182.98.58:8080",
       "type": "vless",
-      "server": "213.199.57.127",
-      "port": 2087,
-      "uuid": "0f82d566-1273-43c5-a73c-229997b3b4b0",
+      "server": "95.182.98.58",
+      "port": 8080,
+      "uuid": "0a75087f-9a8e-42ac-b704-a6dd64b6d4dd",
       "tls": true,
-      "flow": "xtls-rprx-vision"
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 157.173.127.225:443",
@@ -867,15 +851,6 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.25:52014",
-      "type": "vless",
-      "server": "178.92.58.25",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.34:52014",
       "type": "vless",
       "server": "178.92.58.34",
@@ -937,6 +912,15 @@
       "uuid": "767bb494-e396-4293-a7ed-ae3fe7e82382",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 188.130.207.59:8080",
+      "type": "vless",
+      "server": "188.130.207.59",
+      "port": 8080,
+      "uuid": "9b321e6a-3abc-4767-bc8e-7dff17f01b49",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 107.161.160.244:16486",
@@ -1164,6 +1148,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22222",
+      "type": "vless",
+      "server": "35.181.84.188",
+      "port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 52.47.100.157:22222",
       "type": "vless",
       "server": "52.47.100.157",
@@ -1300,26 +1293,6 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.35.39:11371",
-      "type": "vmess",
-      "server": "91.134.35.39",
-      "port": 11371,
-      "uuid": "",
-      "alterId": 0,
-      "cipher": "auto",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.82.254:11371",
-      "type": "vmess",
-      "server": "91.134.82.254",
-      "port": 11371,
-      "uuid": "",
-      "alterId": 0,
-      "cipher": "auto",
-      "tls": true
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.83.192.80:8388",
       "type": "ss",
       "server": "51.83.192.80",
@@ -1364,39 +1337,13 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.18:19999",
-      "type": "ss",
-      "server": "178.92.58.18",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.67.139.180:8088",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 213.199.57.127:2087",
       "type": "vless",
-      "server": "45.67.139.180",
-      "port": 8088,
-      "uuid": "5381017b-e277-4d23-9684-cebb2decd637",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 145.223.68.58:443",
-      "type": "vless",
-      "server": "145.223.68.58",
-      "port": 443,
-      "uuid": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
+      "server": "213.199.57.127",
+      "port": 2087,
+      "uuid": "0f82d566-1273-43c5-a73c-229997b3b4b0",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 188.130.207.59:8080",
-      "type": "vless",
-      "server": "188.130.207.59",
-      "port": 8080,
-      "uuid": "9b321e6a-3abc-4767-bc8e-7dff17f01b49",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 88.218.78.87:8443",
@@ -1545,6 +1492,15 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22223",
+      "type": "vless",
+      "server": "13.36.231.1",
+      "port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.121:19999",
       "type": "ss",
       "server": "38.109.228.121",
@@ -1600,14 +1556,6 @@
       "type": "ss",
       "server": "13.36.247.210",
       "port": 22222,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.45:19999",
-      "type": "ss",
-      "server": "178.92.58.45",
-      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
@@ -1696,6 +1644,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.93.91.9:19999",
+      "type": "ss",
+      "server": "178.93.91.9",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 172.99.189.35:52014",
       "type": "vless",
       "server": "172.99.189.35",
@@ -1732,14 +1688,6 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.60:19999",
       "type": "ss",
       "server": "172.99.189.60",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.9:19999",
-      "type": "ss",
-      "server": "178.92.58.9",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -1862,14 +1810,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.28.118:19999",
-      "type": "ss",
-      "server": "162.19.28.118",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.189:19999",
       "type": "ss",
       "server": "38.109.228.189",
@@ -1892,6 +1832,15 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22224",
+      "type": "vless",
+      "server": "13.36.231.1",
+      "port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.128:19999",
@@ -1921,6 +1870,14 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.54:19999",
       "type": "ss",
       "server": "178.92.58.54",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.18:19999",
+      "type": "ss",
+      "server": "178.92.58.18",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -1991,14 +1948,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8119",
-      "type": "ss",
-      "server": "149.202.82.172",
-      "port": 8119,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.39.44.139:22223",
       "type": "vless",
       "server": "13.39.44.139",
@@ -2006,6 +1955,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8009",
+      "type": "ss",
+      "server": "149.202.82.172",
+      "port": 8009,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 135.125.236.229:50007",
@@ -2024,12 +1981,30 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 45.152.167.40:43",
+      "type": "ss",
+      "server": "45.152.167.40",
+      "port": 43,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.37.156.214:22222",
       "type": "ss",
       "server": "13.37.156.214",
       "port": 22222,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.82.254:11371",
+      "type": "vmess",
+      "server": "91.134.82.254",
+      "port": 11371,
+      "uuid": "",
+      "alterId": 0,
+      "cipher": "auto",
+      "tls": true
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.224.67.176:22223",
@@ -2230,10 +2205,26 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:2376",
+      "type": "ss",
+      "server": "195.154.200.150",
+      "port": 2376,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.220.86.213:443",
       "type": "ss",
       "server": "31.220.86.213",
       "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.57.108.24:154",
+      "type": "ss",
+      "server": "31.57.108.24",
+      "port": 154,
       "cipher": "auto",
       "password": ""
     },
@@ -2288,6 +2279,16 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.35.39:11371",
+      "type": "vmess",
+      "server": "91.134.35.39",
+      "port": 11371,
+      "uuid": "",
+      "alterId": 0,
+      "cipher": "auto",
+      "tls": true
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.188.244.152:22223",
       "type": "ss",
       "server": "15.188.244.152",
@@ -2325,6 +2326,14 @@
       "type": "ss",
       "server": "213.136.92.67",
       "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 163.172.110.153:809",
+      "type": "ss",
+      "server": "163.172.110.153",
+      "port": 809,
       "cipher": "auto",
       "password": ""
     },
@@ -2662,14 +2671,6 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.38.99.96:443",
-      "type": "trojan",
-      "server": "51.38.99.96",
-      "port": 443,
-      "password": "b8808043-6566-4923-9195-e66bfb553d57",
-      "tls": true
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 158.178.206.197:8443",
       "type": "trojan",
       "server": "158.178.206.197",
@@ -2678,11 +2679,11 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.91.11.29:80",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 38.60.136.156:443",
       "type": "trojan",
-      "server": "51.91.11.29",
-      "port": 80,
-      "password": "e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad",
+      "server": "38.60.136.156",
+      "port": 443,
+      "password": "hCunaKqdEJDBO\u002B3jCrJUSMevXOw9Q_r4Ey",
       "tls": true
     },
     {
@@ -2750,14 +2751,6 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.180.36.215:22222",
-      "type": "trojan",
-      "server": "35.180.36.215",
-      "port": 22222,
-      "password": "telegram-id-privatevpns",
-      "tls": true
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.103.56:22222",
       "type": "trojan",
       "server": "35.181.103.56",
@@ -2779,6 +2772,14 @@
       "server": "35.181.181.24",
       "port": 22222,
       "password": "telegram-id-privatevpns",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.19.230.241:443",
+      "type": "trojan",
+      "server": "146.19.230.241",
+      "port": 443,
+      "password": "xxoo",
       "tls": true
     },
     {
@@ -4384,15 +4385,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22222",
-      "type": "vless",
-      "server": "13.38.165.215",
-      "port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22223",
       "type": "vless",
       "server": "13.38.165.215",
@@ -4738,6 +4730,33 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.137.70:22224",
       "type": "vless",
       "server": "15.188.137.70",
+      "port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.163.195:22222",
+      "type": "vless",
+      "server": "15.188.163.195",
+      "port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.163.195:22223",
+      "type": "vless",
+      "server": "15.188.163.195",
+      "port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.163.195:22224",
+      "type": "vless",
+      "server": "15.188.163.195",
       "port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "tls": true,
@@ -5554,15 +5573,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22222",
-      "type": "vless",
-      "server": "35.181.84.188",
-      "port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22223",
       "type": "vless",
       "server": "35.181.84.188",
@@ -5922,12 +5932,12 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 95.179.217.221:443",
-      "type": "trojan",
-      "server": "95.179.217.221",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:443",
+      "type": "ss",
+      "server": "195.154.200.150",
       "port": 443,
-      "password": "79770a32-9607-4919-9483-0f1794559390",
-      "tls": true
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 185.16.110.111:443",
@@ -5947,50 +5957,50 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:7001",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.160:443",
+      "type": "ss",
+      "server": "162.19.59.160",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 92.243.27.51:9802",
+      "type": "ss",
+      "server": "92.243.27.51",
+      "port": 9802,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.178.87.37:810",
+      "type": "ss",
+      "server": "51.178.87.37",
+      "port": 810,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.162:443",
+      "type": "ss",
+      "server": "162.19.59.162",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.66.81:443",
+      "type": "ss",
+      "server": "161.97.66.81",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:6697",
       "type": "ss",
       "server": "149.202.82.172",
-      "port": 7001,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 141.95.160.152:8388",
-      "type": "ss",
-      "server": "141.95.160.152",
-      "port": 8388,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 193.243.147.128:40368",
-      "type": "ss",
-      "server": "193.243.147.128",
-      "port": 40368,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:3389",
-      "type": "ss",
-      "server": "149.202.82.172",
-      "port": 3389,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8091",
-      "type": "ss",
-      "server": "149.202.82.172",
-      "port": 8091,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8080",
-      "type": "ss",
-      "server": "149.202.82.172",
-      "port": 8080,
+      "port": 6697,
       "cipher": "auto",
       "password": ""
     },
@@ -5998,14 +6008,6 @@
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.93.91.18:19999",
       "type": "ss",
       "server": "178.93.91.18",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.27:19999",
-      "type": "ss",
-      "server": "178.92.58.27",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -6091,14 +6093,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.30.148:443",
-      "type": "ss",
-      "server": "13.38.30.148",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 52.47.74.164:443",
       "type": "ss",
       "server": "52.47.74.164",
@@ -6107,18 +6101,18 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.82.101:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 91.134.35.71:19999",
       "type": "ss",
-      "server": "13.38.82.101",
-      "port": 443,
+      "server": "91.134.35.71",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.36.170.247:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.111:19999",
       "type": "ss",
-      "server": "13.36.170.247",
-      "port": 443,
+      "server": "38.109.228.111",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
@@ -6290,6 +6284,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 145.223.68.58:443",
+      "type": "vless",
+      "server": "145.223.68.58",
+      "port": 443,
+      "uuid": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 199.232.169.135:80",
       "type": "vless",
       "server": "199.232.169.135",
@@ -6308,34 +6311,19 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 91.134.35.71:19999",
-      "type": "ss",
-      "server": "91.134.35.71",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.111:19999",
-      "type": "ss",
-      "server": "38.109.228.111",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.67.139.180:8088",
+      "type": "vless",
+      "server": "45.67.139.180",
+      "port": 8088,
+      "uuid": "5381017b-e277-4d23-9684-cebb2decd637",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.149:19999",
       "type": "ss",
       "server": "38.109.228.149",
       "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.68.139:443",
-      "type": "ss",
-      "server": "161.97.68.139",
-      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -7246,10 +7234,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.18.244.2:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8080",
       "type": "ss",
-      "server": "178.18.244.2",
-      "port": 443,
+      "server": "149.202.82.172",
+      "port": 8080,
       "cipher": "auto",
       "password": ""
     },
@@ -7274,6 +7262,14 @@
       "type": "ss",
       "server": "149.202.82.172",
       "port": 5003,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:3389",
+      "type": "ss",
+      "server": "149.202.82.172",
+      "port": 3389,
       "cipher": "auto",
       "password": ""
     },
@@ -9539,53 +9535,45 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 15.237.50.200:22222",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.110:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.22:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 62.210.91.2:23576",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.160:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.180.202.29:22222",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22224",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 92.243.27.51:9802",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.178.87.37:810",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.195.219.173:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.175:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.162:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.162:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.22:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 141.227.178.165:25365",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 62.210.91.10:23576",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 38.60.136.156:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 141.95.61.209:1145",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 176.31.83.90:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.70.158.111:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22223",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.161:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8009",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 15.236.122.160:22222",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.66.81:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.19.230.241:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:6697",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 62.210.91.2:23576",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.91.11.29:80",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.68.139:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 62.210.254.72:28443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.110:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.25:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 79.127.169.139:52014",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:2376",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.210:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8008",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 163.172.110.153:809",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.87:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.36:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:5500",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.38.99.96:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.180.36.215:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.144:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.44.167.32:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.245:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.161:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 15.236.122.160:22222",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 135.125.244.103:989",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.165:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.87:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 141.227.178.165:25365",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8008",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.70.158.111:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.18.244.2:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8119",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.36:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.162:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.210:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.30.148:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.39.158.181:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.188.78.80:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.224.211.68:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 35.181.49.158:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.44.167.32:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.36.244.67:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.46.30:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.54.58:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.76.129:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.77.58:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.82.101:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.39.242.163:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.188.147.219:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.188.74.235:443",
@@ -9603,28 +9591,34 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.44.168.5:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 52.47.205.24:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 54.36.174.134:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.245:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 54.36.174.140:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.77.225.200:8388",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.255.13.232:8388",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.57.108.24:154",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 45.152.167.40:42",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 45.152.167.40:43",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.77.144.182:8080",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 173.212.251.231:51058",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 2.4.8.0:2",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 2.7.1.2:5",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 2.7.9.2:1",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 2.7.9.2:6",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.28.118:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.175:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.22:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.27:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.142:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.93.91.9:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.27:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.45:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.9:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.22:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 79.137.99.183:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.53:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 141.227.134.63:17000",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 107.161.160.28:8388",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 77.216.138.73:2083",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 51.75.118.18:20113",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 166.0.132.251:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 213.199.57.127:2087",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 95.182.98.58:8080",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 157.173.127.225:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 88.151.197.87:2025",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 51.195.40.174:43958",
@@ -9643,7 +9637,6 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 167.17.64.244:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 167.17.64.245:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 167.17.64.39:52014",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.25:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.34:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.92.58.7:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.93.91.7:52014",
@@ -9651,6 +9644,7 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 31.220.86.213:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 162.19.156.14:6800",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.39.255.134:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 188.130.207.59:8080",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 107.161.160.244:16486",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 107.161.160.244:24190",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 152.89.253.167:22413",
@@ -9676,6 +9670,7 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.224.71.113:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.224.71.113:22224",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.237.102.10:22223",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 52.47.100.157:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 162.19.10.99:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.13.119.219:8888",
@@ -9690,20 +9685,15 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 38.109.228.180:1270",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 38.109.228.210:1270",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 38.109.228.21:1270",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.35.39:11371",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.82.254:11371",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.83.192.80:8388",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 50.7.33.218:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.144.28.39:2096",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 149.202.58.99:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - HYSTERIA2 13.36.234.11:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - HYSTERIA2 62.210.124.146:22000",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.144.28.39:2083",
         "\uD83C\uDDEB\uD83C\uDDF7 France - HYSTERIA2 35.181.166.40:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - HYSTERIA2 62.210.124.146:22000",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.18:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.67.139.180:8088",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 145.223.68.58:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - HYSTERIA2 13.36.234.11:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 188.130.207.59:8080",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 213.199.57.127:2087",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 88.218.78.87:8443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 57.128.173.6:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 54.36.174.181:5600",
@@ -9722,6 +9712,7 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 46.105.222.153:8443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.146:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.49:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.121:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.247.210:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.39.9.5:22222",
@@ -9729,7 +9720,6 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.227:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.37.77.111:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.36.247.210:22222",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.45:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.65:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.46:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.244.152:22223",
@@ -9740,12 +9730,12 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 79.127.134.247:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.224.67.176:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.36:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.93.91.9:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 172.99.189.35:52014",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.223:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.237.187.247:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.202:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.60:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.9:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.37.177.182:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.37.77.111:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.142:19999",
@@ -9760,15 +9750,16 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.39.9.5:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 91.134.35.7:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.36.231.1:22222",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.28.118:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.189:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.79:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.21:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.231.1:22224",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.128:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.244:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - HY2 13.36.234.11:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.180:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.54:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.18:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.36.247.210:22224",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.43:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.99.189.13:19999",
@@ -9777,11 +9768,13 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 95.85.90.181:803",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.156.14:6800",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.237.161.217:22223",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8119",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.39.44.139:22223",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8009",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 135.125.236.229:50007",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.37.177.182:22223",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 45.152.167.40:43",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.37.156.214:22222",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.82.254:11371",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.224.67.176:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.237.161.217:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 178.92.58.24:11371",
@@ -9807,18 +9800,22 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 141.95.0.23:810",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.216.168.101:9543",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 141.95.0.23:800",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:2376",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.220.86.213:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.57.108.24:154",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 83.136.209.155:20302",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 54.37.139.110:989",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.128:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 162.19.180.152:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 78.17.208.185:8444",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 82.25.63.64:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VMESS 91.134.35.39:11371",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.188.244.152:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 54.37.136.249:989",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 15.188.244.152:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 51.255.166.202:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 213.136.92.67:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 163.172.110.153:809",
         "\uD83C\uDDEB\uD83C\uDDF7 France - HYSTERIA2 51.159.111.32:5355",
         "\uD83C\uDDEB\uD83C\uDDF7 France - HY2 129.151.251.122:35000",
         "\uD83C\uDDEB\uD83C\uDDF7 France - HY2 62.210.124.146:22000",
@@ -9897,9 +9894,8 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 141.11.203.168:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 141.11.203.191:8443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 141.11.203.203:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.38.99.96:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 158.178.206.197:8443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 51.91.11.29:80",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 38.60.136.156:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 135.125.232.253:2053",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 141.94.68.216:2053",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 185.16.110.195:2096",
@@ -9908,10 +9904,10 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.103.56:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.136.255:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.181.24:22223",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.180.36.215:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.103.56:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.136.255:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 35.181.181.24:22222",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 146.19.230.241:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 141.11.203.251:8880",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 185.16.110.251:8880",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 185.16.110.107:443",
@@ -10090,7 +10086,6 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.37.9.83:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.37.9.83:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.37.9.83:22224",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.165.215:22224",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 13.38.2.53:22222",
@@ -10130,6 +10125,9 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.137.70:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.137.70:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.137.70:22224",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.163.195:22222",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.163.195:22223",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.163.195:22224",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.166.102:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.166.102:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 15.188.166.102:22224",
@@ -10220,7 +10218,6 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.38.160:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.38.160:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.38.160:22224",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22222",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22223",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 35.181.84.188:22224",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 51.44.126.21:22222",
@@ -10261,17 +10258,16 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 109.172.55.157:19547",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 199.232.170.228:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 213.167.242.23:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - TROJAN 95.179.217.221:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 195.154.200.150:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 185.16.110.111:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 185.16.110.111:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:7001",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 141.95.160.152:8388",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 193.243.147.128:40368",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:3389",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8091",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8080",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.160:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 92.243.27.51:9802",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 51.178.87.37:810",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.59.162:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.66.81:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:6697",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.93.91.18:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.92.58.27:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.143:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.177:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 167.17.64.193:19999",
@@ -10282,10 +10278,9 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.67:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 23.162.152.8:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 35.181.4.154:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.30.148:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 52.47.74.164:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.82.101:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.36.170.247:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 91.134.35.71:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.111:19999",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 104.252.89.250:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 62.210.91.10:23576",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 13.38.165.215:22222",
@@ -10305,12 +10300,11 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 135.125.75.225:2086",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 178.32.99.228:80",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 84.247.129.205:4433",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 145.223.68.58:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 199.232.169.135:80",
         "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 199.232.169.135:443",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 91.134.35.71:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.111:19999",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - VLESS 45.67.139.180:8088",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 38.109.228.149:19999",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 161.97.68.139:443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 145.239.55.210:80",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 172.232.43.39:80",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 31.56.228.92:1080",
@@ -10413,10 +10407,11 @@
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:7307",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8882",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:3306",
-        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 178.18.244.2:443",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:8080",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:5001",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:7002",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:5003",
+        "\uD83C\uDDEB\uD83C\uDDF7 France - SS 149.202.82.172:3389",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 135.125.191.180:2053",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 152.228.135.204:8443",
         "\uD83C\uDDEB\uD83C\uDDF7 France - SS 162.19.243.106:2053",

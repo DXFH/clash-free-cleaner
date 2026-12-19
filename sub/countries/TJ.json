@@ -8,18 +8,28 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.16:52014",
+      "name": "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.7:52014",
       "type": "vless",
-      "server": "186.241.190.16",
+      "server": "186.241.190.7",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.7:52014",
+      "name": "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VMESS 186.241.190.17:1270",
+      "type": "vmess",
+      "server": "186.241.190.17",
+      "port": 1270,
+      "uuid": "",
+      "alterId": 0,
+      "cipher": "auto",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.16:52014",
       "type": "vless",
-      "server": "186.241.190.7",
+      "server": "186.241.190.16",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
@@ -30,16 +40,6 @@
       "type": "vmess",
       "server": "186.241.190.15",
       "port": 11371,
-      "uuid": "",
-      "alterId": 0,
-      "cipher": "auto",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VMESS 186.241.190.17:1270",
-      "type": "vmess",
-      "server": "186.241.190.17",
-      "port": 1270,
       "uuid": "",
       "alterId": 0,
       "cipher": "auto",
@@ -107,10 +107,10 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.16:52014",
         "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.7:52014",
-        "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VMESS 186.241.190.15:11371",
         "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VMESS 186.241.190.17:1270",
+        "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VLESS 186.241.190.16:52014",
+        "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - VMESS 186.241.190.15:11371",
         "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - SS 186.241.190.16:52014",
         "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - SS 186.241.190.9:19999",
         "\uD83C\uDDF9\uD83C\uDDEF Tajikistan - SS 186.241.190.8:1270",
