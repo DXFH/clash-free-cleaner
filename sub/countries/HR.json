@@ -8,14 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.64:989",
-      "type": "ss",
-      "server": "46.183.184.64",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.61:989",
       "type": "ss",
       "server": "46.183.184.61",
@@ -28,6 +20,14 @@
       "type": "ss",
       "server": "82.47.142.9",
       "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.64:989",
+      "type": "ss",
+      "server": "46.183.184.64",
+      "port": 989,
       "cipher": "auto",
       "password": ""
     },
@@ -47,6 +47,15 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 82.47.142.16:52014",
+      "type": "vless",
+      "server": "82.47.142.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision#\uD83C\uDF10\u0633\u0631\u0648\u0631 415 | Aza-28| MTSRVRS"
     },
     {
       "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 79.127.144.65:19999",
@@ -105,15 +114,6 @@
       "port": 989,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 82.47.142.16:52014",
-      "type": "vless",
-      "server": "82.47.142.16",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 5.181.2.78:8443",
@@ -179,11 +179,12 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.64:989",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.61:989",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 82.47.142.9:19999",
+        "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.64:989",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - TROJAN 213.182.199.137:443",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 82.47.142.7:52014",
+        "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 82.47.142.16:52014",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 79.127.144.65:19999",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.60:989",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - TROJAN 213.182.199.195:2096",
@@ -191,7 +192,6 @@
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 45.95.169.35:443",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 45.95.169.44:443",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 46.183.184.62:989",
-        "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 82.47.142.16:52014",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - VLESS 5.181.2.78:8443",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 5.181.2.73:43248",
         "\uD83C\uDDED\uD83C\uDDF7 Croatia - SS 5.181.2.76:36608",
