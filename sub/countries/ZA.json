@@ -8,6 +8,14 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.156.224:443",
+      "type": "ss",
+      "server": "102.37.156.224",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.203.152:443",
       "type": "ss",
       "server": "20.164.203.152",
@@ -64,9 +72,9 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.156.224:443",
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.229.172:443",
       "type": "ss",
-      "server": "102.37.156.224",
+      "server": "102.133.229.172",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -86,15 +94,6 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.209.116.7:52014",
-      "type": "vless",
-      "server": "102.209.116.7",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 31.43.191.99:443",
@@ -312,10 +311,10 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.229.172:443",
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.209.116.7:19999",
       "type": "ss",
-      "server": "102.133.229.172",
-      "port": 443,
+      "server": "102.209.116.7",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
@@ -332,6 +331,14 @@
       "type": "ss",
       "server": "41.203.4.34",
       "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 217.217.207.9:19999",
+      "type": "ss",
+      "server": "217.217.207.9",
+      "port": 19999,
       "cipher": "auto",
       "password": ""
     },
@@ -570,6 +577,7 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.156.224:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.203.152:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.205.35:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 4.221.224.246:443",
@@ -577,10 +585,9 @@
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.213.247:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.220.189:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.165.160:16233",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.156.224:443",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.229.172:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 40.123.248.115:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 161.123.241.15:19999",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 102.209.116.7:52014",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 31.43.191.99:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VMESS 20.164.203.152:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.165.47.134:47121",
@@ -606,9 +613,10 @@
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 156.255.90.175:2053",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 156.255.90.175:8443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - VLESS 160.123.255.201:443",
-        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.133.229.172:443",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.209.116.7:19999",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.87.107.99:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 41.203.4.34:989",
+        "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 217.217.207.9:19999",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.201.229:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 102.37.103.137:443",
         "\uD83C\uDDFF\uD83C\uDDE6 South Africa - SS 20.164.212.146:443",
