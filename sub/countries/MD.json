@@ -8,6 +8,15 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.71:52014",
+      "type": "vless",
+      "server": "158.173.196.71",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.82:19999",
       "type": "ss",
       "server": "158.173.196.82",
@@ -40,15 +49,6 @@
       "uuid": "2f35965a-9a9b-45fd-ba32-987296dfb6be",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.71:52014",
-      "type": "vless",
-      "server": "158.173.196.71",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 144.31.131.241:8443",
@@ -86,14 +86,21 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VMESS 158.173.196.72:1270",
-      "type": "vmess",
-      "server": "158.173.196.72",
-      "port": 1270,
-      "uuid": "",
-      "alterId": 0,
+      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.71:52014",
+      "type": "ss",
+      "server": "158.173.196.71",
+      "port": 52014,
       "cipher": "auto",
-      "tls": true
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.80:52014",
+      "type": "vless",
+      "server": "158.173.196.80",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 194.33.40.114:33992",
@@ -108,14 +115,6 @@
       "type": "ss",
       "server": "192.121.87.89",
       "port": 989,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.71:52014",
-      "type": "ss",
-      "server": "158.173.196.71",
-      "port": 52014,
       "cipher": "auto",
       "password": ""
     },
@@ -189,15 +188,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.80:52014",
-      "type": "vless",
-      "server": "158.173.196.80",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 80.96.113.48:443",
       "type": "vless",
       "server": "80.96.113.48",
@@ -260,13 +250,13 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 78.40.117.121:8443",
+      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 80.96.109.223:5000",
       "type": "vless",
-      "server": "78.40.117.121",
-      "port": 8443,
-      "uuid": "ca424dc3c7494da9a1b4daf397932b71",
+      "server": "80.96.109.223",
+      "port": 5000,
+      "uuid": "1206bad5-dcc9-410e-9595-d9fe9ee54085",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision#@vpnclashfa - 2572"
     },
     {
       "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - TROJAN 78.40.117.167:9443",
@@ -283,15 +273,6 @@
       "port": 990,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 80.96.109.223:5000",
-      "type": "vless",
-      "server": "80.96.109.223",
-      "port": 5000,
-      "uuid": "1206bad5-dcc9-410e-9595-d9fe9ee54085",
-      "tls": true,
-      "flow": "xtls-rprx-vision#%40MiTiVPN%20-%20%F0%9F%87%B2%F0%9F%87%A9"
     },
     {
       "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 80.96.109.223:5000",
@@ -324,14 +305,6 @@
       "port": 443,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 94.103.2.48:443",
-      "type": "ss",
-      "server": "94.103.2.48",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
     }
   ],
   "proxy_groups": [
@@ -339,19 +312,19 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
+        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.71:52014",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.82:19999",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.73:19999",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 143.246.219.3:8444",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 89.35.14.33:443",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.71:52014",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 144.31.131.241:8443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 94.103.2.48:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 94.158.245.25:8443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 45.145.0.31:51348",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VMESS 158.173.196.72:1270",
+        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.71:52014",
+        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.80:52014",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 194.33.40.114:33992",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 192.121.87.89:989",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.71:52014",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 176.123.1.175:990",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 185.153.197.5:989",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 94.103.15.110:443",
@@ -360,7 +333,6 @@
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 78.40.117.71:8443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 78.40.117.241:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 178.175.134.2:989",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 158.173.196.80:52014",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 80.96.113.48:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 89.35.14.34:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 89.35.14.32:443",
@@ -368,15 +340,13 @@
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 89.35.14.30:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 194.180.191.200:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 158.173.196.72:1270",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 78.40.117.121:8443",
+        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 80.96.109.223:5000",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - TROJAN 78.40.117.167:9443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 176.123.5.253:990",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - VLESS 80.96.109.223:5000",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 80.96.109.223:5000",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 89.35.14.31:443",
         "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 89.35.14.34:443",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 89.35.14.41:443",
-        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 94.103.2.48:443"
+        "\uD83C\uDDF2\uD83C\uDDE9 Moldova - SS 89.35.14.41:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,
