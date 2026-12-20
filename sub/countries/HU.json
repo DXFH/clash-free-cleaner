@@ -8,6 +8,15 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDED\uD83C\uDDFA Hungary - VLESS 87.229.35.7:52014",
+      "type": "vless",
+      "server": "87.229.35.7",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDED\uD83C\uDDFA Hungary - TROJAN 185.225.68.232:443",
       "type": "trojan",
       "server": "185.225.68.232",
@@ -16,13 +25,14 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDED\uD83C\uDDFA Hungary - VLESS 87.229.35.7:52014",
-      "type": "vless",
-      "server": "87.229.35.7",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
+      "name": "\uD83C\uDDED\uD83C\uDDFA Hungary - VMESS 87.229.35.8:1270",
+      "type": "vmess",
+      "server": "87.229.35.8",
+      "port": 1270,
+      "uuid": "",
+      "alterId": 0,
+      "cipher": "auto",
+      "tls": true
     },
     {
       "name": "\uD83C\uDDED\uD83C\uDDFA Hungary - SS 194.71.130.160:989",
@@ -133,8 +143,9 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDED\uD83C\uDDFA Hungary - TROJAN 185.225.68.232:443",
         "\uD83C\uDDED\uD83C\uDDFA Hungary - VLESS 87.229.35.7:52014",
+        "\uD83C\uDDED\uD83C\uDDFA Hungary - TROJAN 185.225.68.232:443",
+        "\uD83C\uDDED\uD83C\uDDFA Hungary - VMESS 87.229.35.8:1270",
         "\uD83C\uDDED\uD83C\uDDFA Hungary - SS 194.71.130.160:989",
         "\uD83C\uDDED\uD83C\uDDFA Hungary - SS 185.163.204.94:990",
         "\uD83C\uDDED\uD83C\uDDFA Hungary - SS 95.164.10.228:443",
