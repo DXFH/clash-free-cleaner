@@ -8,14 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 37.252.5.234:989",
-      "type": "ss",
-      "server": "37.252.5.234",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 158.173.197.7:52014",
       "type": "vless",
       "server": "158.173.197.7",
@@ -31,14 +23,6 @@
       "port": 443,
       "password": "xxoo",
       "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 158.173.197.9:19999",
-      "type": "ss",
-      "server": "158.173.197.9",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
     },
     {
       "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 5.253.176.70:19999",
@@ -157,6 +141,23 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:443",
+      "type": "vless",
+      "server": "132.243.74.210",
+      "port": 443,
+      "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 158.173.197.9:19999",
+      "type": "ss",
+      "server": "158.173.197.9",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 158.173.197.16:52014",
       "type": "vless",
       "server": "158.173.197.16",
@@ -164,6 +165,14 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 37.252.5.234:989",
+      "type": "ss",
+      "server": "37.252.5.234",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 93.89.220.37:443",
@@ -427,10 +436,10 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:4443",
+      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:8443",
       "type": "vless",
       "server": "132.243.74.210",
-      "port": 4443,
+      "port": 8443,
       "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
       "tls": true,
       "flow": ""
@@ -445,19 +454,10 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:443",
+      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:4443",
       "type": "vless",
       "server": "132.243.74.210",
-      "port": 443,
-      "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:8443",
-      "type": "vless",
-      "server": "132.243.74.210",
-      "port": 8443,
+      "port": 4443,
       "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
       "tls": true,
       "flow": ""
@@ -946,10 +946,8 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 37.252.5.234:989",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 158.173.197.7:52014",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - TROJAN 138.124.183.216:443",
-        "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 158.173.197.9:19999",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 5.253.176.70:19999",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.65.72:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 79.182.72.146:443",
@@ -963,8 +961,11 @@
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 212.87.190.2:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 212.2.36.103:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 79.182.72.87:443",
+        "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - HYSTERIA2 217.60.182.79:443",
+        "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 158.173.197.9:19999",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 158.173.197.16:52014",
+        "\uD83C\uDDEA\uD83C\uDDEA Estonia - SS 37.252.5.234:989",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 93.89.220.37:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VMESS 158.173.197.6:11371",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VMESS 158.173.197.15:11371",
@@ -996,10 +997,9 @@
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 5.175.178.184:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 185.215.186.26:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 5.175.178.183:443",
-        "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:4443",
-        "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 77.239.126.156:443",
-        "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:8443",
+        "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 77.239.126.156:443",
+        "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 132.243.74.210:4443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 185.31.242.61:443",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 185.155.97.58:45176",
         "\uD83C\uDDEA\uD83C\uDDEA Estonia - VLESS 45.80.110.222:2087",
