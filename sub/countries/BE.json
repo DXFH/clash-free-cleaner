@@ -8,12 +8,13 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 192.71.249.78:989",
-      "type": "ss",
-      "server": "192.71.249.78",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.224:52014",
+      "type": "vless",
+      "server": "82.152.192.224",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision#\u26A1 b2n.ir/v2ray-configs | 830"
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.103:19999",
@@ -127,15 +128,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.224:52014",
-      "type": "vless",
-      "server": "82.152.192.224",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision#@V2rayNPVTConfig"
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.232:52014",
@@ -463,18 +455,26 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.109:52014",
+      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 192.71.249.78:989",
+      "type": "ss",
+      "server": "192.71.249.78",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.7:52014",
       "type": "vless",
-      "server": "82.152.192.109",
+      "server": "82.152.192.7",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.7:52014",
+      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.109:52014",
       "type": "vless",
-      "server": "82.152.192.7",
+      "server": "82.152.192.109",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
@@ -499,14 +499,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.21:11371",
-      "type": "ss",
-      "server": "82.152.192.21",
-      "port": 11371,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 195.86.42.144:1270",
       "type": "ss",
       "server": "195.86.42.144",
@@ -522,6 +514,14 @@
       "uuid": "c28ee61d-0d43-4e69-8e6a-6397ed0ffc03",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.21:11371",
+      "type": "ss",
+      "server": "82.152.192.21",
+      "port": 11371,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.224:52014",
@@ -561,7 +561,7 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 192.71.249.78:989",
+        "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.224:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.103:19999",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.60:19999",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.95:19999",
@@ -575,7 +575,6 @@
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.208:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.20:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.216:52014",
-        "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.224:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.232:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.30:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.58:52014",
@@ -615,13 +614,14 @@
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 37.120.218.253:40093",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 151.101.10.133:443",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 140.248.65.255:443",
-        "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.109:52014",
+        "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 192.71.249.78:989",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.7:52014",
+        "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 82.152.192.109:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VMESS 82.152.192.79:1270",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.38:1270",
-        "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.21:11371",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 195.86.42.144:1270",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - VLESS 109.69.218.164:443",
+        "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.21:11371",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.224:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.30:52014",
         "\uD83C\uDDE7\uD83C\uDDEA Belgium - SS 82.152.192.58:52014",
