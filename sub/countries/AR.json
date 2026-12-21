@@ -8,15 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF7 Argentina - VLESS 89.40.166.16:52014",
-      "type": "vless",
-      "server": "89.40.166.16",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 89.40.166.9:19999",
       "type": "ss",
       "server": "89.40.166.9",
@@ -39,6 +30,15 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF7 Argentina - VLESS 89.40.166.16:52014",
+      "type": "vless",
+      "server": "89.40.166.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE6\uD83C\uDDF7 Argentina - VLESS 89.40.166.7:52014",
@@ -90,6 +90,14 @@
       "tls": true
     },
     {
+      "name": "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 89.40.166.7:52014",
+      "type": "ss",
+      "server": "89.40.166.7",
+      "port": 52014,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDE6\uD83C\uDDF7 Argentina - TROJAN 130.94.107.171:443",
       "type": "trojan",
       "server": "130.94.107.171",
@@ -103,16 +111,17 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE6\uD83C\uDDF7 Argentina - VLESS 89.40.166.16:52014",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 89.40.166.9:19999",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 89.40.166.18:19999",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 149.22.83.129:19999",
+        "\uD83C\uDDE6\uD83C\uDDF7 Argentina - VLESS 89.40.166.16:52014",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - VLESS 89.40.166.7:52014",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 154.205.154.200:11201",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 190.103.176.123:8443",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 190.103.176.32:990",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 38.54.45.129:990",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - TROJAN 149.104.92.121:16478",
+        "\uD83C\uDDE6\uD83C\uDDF7 Argentina - SS 89.40.166.7:52014",
         "\uD83C\uDDE6\uD83C\uDDF7 Argentina - TROJAN 130.94.107.171:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
