@@ -8,14 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.231.233.146:19999",
-      "type": "ss",
-      "server": "185.231.233.146",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDF5\uD83C\uDDF9 Portugal - VLESS 185.222.203.16:52014",
       "type": "vless",
       "server": "185.222.203.16",
@@ -23,6 +15,14 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.231.233.146:19999",
+      "type": "ss",
+      "server": "185.231.233.146",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.222.203.18:19999",
@@ -121,8 +121,8 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.231.233.146:19999",
         "\uD83C\uDDF5\uD83C\uDDF9 Portugal - VLESS 185.222.203.16:52014",
+        "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.231.233.146:19999",
         "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.222.203.18:19999",
         "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.222.203.9:19999",
         "\uD83C\uDDF5\uD83C\uDDF9 Portugal - SS 185.222.203.16:52014",
