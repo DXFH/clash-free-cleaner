@@ -8,23 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.9:19999",
-      "type": "ss",
-      "server": "212.60.154.9",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VLESS 212.60.154.16:52014",
-      "type": "vless",
-      "server": "212.60.154.16",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VLESS 212.60.154.7:52014",
       "type": "vless",
       "server": "212.60.154.7",
@@ -32,6 +15,14 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.9:19999",
+      "type": "ss",
+      "server": "212.60.154.9",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VMESS 212.60.154.8:1270",
@@ -50,6 +41,15 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VLESS 212.60.154.16:52014",
+      "type": "vless",
+      "server": "212.60.154.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.15:11371",
@@ -81,11 +81,11 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.9:19999",
-        "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VLESS 212.60.154.16:52014",
         "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VLESS 212.60.154.7:52014",
+        "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.9:19999",
         "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VMESS 212.60.154.8:1270",
         "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.18:19999",
+        "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - VLESS 212.60.154.16:52014",
         "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.15:11371",
         "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.7:52014",
         "\uD83C\uDDF9\uD83C\uDDF2 Turkmenistan - SS 212.60.154.8:1270"
