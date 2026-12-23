@@ -8,24 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 107.161.174.84:8080",
-      "type": "vless",
-      "server": "107.161.174.84",
-      "port": 8080,
-      "uuid": "e8ded7a6-7d8f-47ab-87b6-5f153dd84b38",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.96.242:4545",
-      "type": "vless",
-      "server": "206.1.96.242",
-      "port": 4545,
-      "uuid": "cc7d7117-bfcc-447a-a985-90549ba4ddb6",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 206.1.103.120:43994",
       "type": "ss",
       "server": "206.1.103.120",
@@ -320,11 +302,38 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.96.242:4545",
+      "type": "vless",
+      "server": "206.1.96.242",
+      "port": 4545,
+      "uuid": "cc7d7117-bfcc-447a-a985-90549ba4ddb6",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 87.120.106.147:443",
       "type": "vless",
       "server": "87.120.106.147",
       "port": 443,
       "uuid": "dcd76488-b856-490f-8a0c-29a11dd0d522",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 107.161.174.84:8080",
+      "type": "vless",
+      "server": "107.161.174.84",
+      "port": 8080,
+      "uuid": "e8ded7a6-7d8f-47ab-87b6-5f153dd84b38",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 64.49.15.208:8080",
+      "type": "vless",
+      "server": "64.49.15.208",
+      "port": 8080,
+      "uuid": "f3ac470c-cac6-4231-b738-cf7d5478fbbb",
       "tls": true,
       "flow": ""
     },
@@ -343,15 +352,6 @@
       "server": "185.71.219.128",
       "port": 8443,
       "uuid": "f4ade6db-3c64-4939-9f32-788b87a9392f",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.103.35:8080",
-      "type": "vless",
-      "server": "206.1.103.35",
-      "port": 8080,
-      "uuid": "faa08775-2a08-4631-8de5-a3f510275c4d",
       "tls": true,
       "flow": ""
     },
@@ -480,6 +480,15 @@
       "port": 812,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.103.35:8080",
+      "type": "vless",
+      "server": "206.1.103.35",
+      "port": 8080,
+      "uuid": "faa08775-2a08-4631-8de5-a3f510275c4d",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 45.74.178.41:719",
@@ -1043,15 +1052,6 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 188.132.174.143:443",
-      "type": "vless",
-      "server": "188.132.174.143",
-      "port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 168.222.66.17:1270",
       "type": "ss",
       "server": "168.222.66.17",
@@ -1279,6 +1279,15 @@
       "uuid": "43244398-a7f4-49c9-8c6e-5cff05c53260",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 188.132.174.143:443",
+      "type": "vless",
+      "server": "188.132.174.143",
+      "port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 212.87.199.122:58416",
@@ -1648,8 +1657,6 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 107.161.174.84:8080",
-        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.96.242:4545",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 206.1.103.120:43994",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 206.1.103.22:44364",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 206.1.103.22:46382",
@@ -1684,10 +1691,12 @@
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 45.74.178.41:719",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 87.120.106.235:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 213.156.152.234:13852",
+        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.96.242:4545",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 87.120.106.147:443",
+        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 107.161.174.84:8080",
+        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 64.49.15.208:8080",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 185.71.219.128:80",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 185.71.219.128:8443",
-        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.103.35:8080",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 153.52.92.239:11437",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 185.123.100.56:8443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.103.190:8080",
@@ -1703,6 +1712,7 @@
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 185.17.113.234:804",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 185.219.134.52:50007",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 185.17.113.234:812",
+        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.103.35:8080",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 45.74.178.41:719",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - HY2 185.219.132.29:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SOCKS5 212.87.198.96:1080",
@@ -1735,7 +1745,6 @@
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 153.52.92.13:25945",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 213.142.156.169:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 213.142.156.169:443",
-        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - HYSTERIA2 5.175.136.248:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 168.222.66.16:52014",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 206.1.103.190:8080",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 185.255.95.247:27265",
@@ -1770,7 +1779,6 @@
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.103.201:8080",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 38.17.64.132:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 38.17.64.196:443",
-        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 188.132.174.143:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 168.222.66.17:1270",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - SS 168.222.66.15:11371",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 62.60.233.157:8444",
@@ -1798,6 +1806,7 @@
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 206.1.99.60:14420",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 188.132.237.20:2095",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 87.120.106.155:443",
+        "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 188.132.174.143:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 212.87.199.122:58416",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 38.180.209.248:443",
         "\uD83C\uDDF9\uD83C\uDDF7 T\u00FCrkiye - VLESS 185.71.219.81:28454",
