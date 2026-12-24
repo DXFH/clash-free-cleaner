@@ -8,14 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.77:19999",
-      "type": "ss",
-      "server": "103.14.27.77",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.51:8443",
       "type": "vless",
       "server": "179.253.160.51",
@@ -23,6 +15,14 @@
       "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.77:19999",
+      "type": "ss",
+      "server": "103.14.27.77",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.239:19999",
@@ -380,8 +380,8 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.77:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.51:8443",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.77:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.239:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 23.251.56.78:443",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.59:8443",
