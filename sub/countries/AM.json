@@ -8,21 +8,21 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.92.157:8443",
-      "type": "vless",
-      "server": "88.218.92.157",
-      "port": 8443,
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 88.218.92.157:8443",
+      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 146.185.248.22:989",
       "type": "ss",
-      "server": "88.218.92.157",
-      "port": 8443,
+      "server": "146.185.248.22",
+      "port": 989,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 157.228.69.149:443",
+      "type": "vless",
+      "server": "157.228.69.149",
+      "port": 443,
+      "uuid": "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - TROJAN 188.164.159.107:2096",
@@ -331,12 +331,39 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 146.185.248.22:989",
+      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 178.160.229.121:443",
       "type": "ss",
-      "server": "146.185.248.22",
-      "port": 989,
+      "server": "178.160.229.121",
+      "port": 443,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 178.160.229.121:443",
+      "type": "vless",
+      "server": "178.160.229.121",
+      "port": 443,
+      "uuid": "8800cf1c-6a70-42e2-98e3-bf8308bacfbe",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.92.157:8443",
+      "type": "vless",
+      "server": "88.218.92.157",
+      "port": 8443,
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.94.135:2053",
+      "type": "vless",
+      "server": "88.218.94.135",
+      "port": 2053,
+      "uuid": "65e6ce01-105c-4c53-b93e-2a3a9b7ab631",
+      "tls": true,
+      "flow": ""
     }
   ],
   "proxy_groups": [
@@ -344,8 +371,8 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.92.157:8443",
-        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 88.218.92.157:8443",
+        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 146.185.248.22:989",
+        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 157.228.69.149:443",
         "\uD83C\uDDE6\uD83C\uDDF2 Armenia - TROJAN 188.164.159.107:2096",
         "\uD83C\uDDE6\uD83C\uDDF2 Armenia - TROJAN 188.164.159.138:2083",
         "\uD83C\uDDE6\uD83C\uDDF2 Armenia - TROJAN 188.164.159.171:443",
@@ -383,7 +410,10 @@
         "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 188.164.158.168:8880",
         "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.95.8:8880",
         "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 88.218.95.8:8880",
-        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 146.185.248.22:989"
+        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - SS 178.160.229.121:443",
+        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 178.160.229.121:443",
+        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.92.157:8443",
+        "\uD83C\uDDE6\uD83C\uDDF2 Armenia - VLESS 88.218.94.135:2053"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,
