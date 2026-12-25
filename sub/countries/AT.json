@@ -8,31 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.80.170:443",
-      "type": "vless",
-      "server": "83.141.80.170",
-      "port": 443,
-      "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - TROJAN 185.126.236.44:443",
-      "type": "trojan",
-      "server": "185.126.236.44",
-      "port": 443,
-      "password": "BSs5IAVMQdYuykvDsOYZoa6gNPSGBjAbLL",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 212.113.106.243:12949",
-      "type": "ss",
-      "server": "212.113.106.243",
-      "port": 12949,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 45.88.183.156:12794",
       "type": "vless",
       "server": "45.88.183.156",
@@ -46,6 +21,14 @@
       "type": "ss",
       "server": "152.53.1.57",
       "port": 8388,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 212.113.106.243:12949",
+      "type": "ss",
+      "server": "212.113.106.243",
+      "port": 12949,
       "cipher": "auto",
       "password": ""
     },
@@ -122,13 +105,13 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.82.61:8443",
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.80.170:443",
       "type": "vless",
-      "server": "83.141.82.61",
-      "port": 8443,
-      "uuid": "0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7",
+      "server": "83.141.80.170",
+      "port": 443,
+      "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 138.124.90.40:35872",
@@ -145,6 +128,15 @@
       "server": "62.60.239.64",
       "port": 443,
       "uuid": "8be01479-c393-53a3-aa52-2793f97f54cc",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 185.207.139.112:8443",
+      "type": "vless",
+      "server": "185.207.139.112",
+      "port": 8443,
+      "uuid": "d21b34d9-59af-42c1-87ed-1086c8f15678",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -173,18 +165,46 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.44:52014",
+      "type": "vless",
+      "server": "154.47.19.44",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.45:52014",
+      "type": "vless",
+      "server": "154.47.19.45",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.82.61:8443",
+      "type": "vless",
+      "server": "83.141.82.61",
+      "port": 8443,
+      "uuid": "0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 157.173.29.240:443",
+      "type": "vless",
+      "server": "157.173.29.240",
+      "port": 443,
+      "uuid": "d21b34d9-59af-42c1-87ed-1086c8f15678",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 62.60.239.64:443",
       "type": "ss",
       "server": "62.60.239.64",
       "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 146.70.28.93:43893",
-      "type": "ss",
-      "server": "146.70.28.93",
-      "port": 43893,
       "cipher": "auto",
       "password": ""
     },
@@ -197,13 +217,12 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 85.192.27.148:4443",
-      "type": "vless",
-      "server": "85.192.27.148",
-      "port": 4443,
-      "uuid": "8182a5f5-f32c-47de-ac38-010e8681d7cb",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 146.70.28.93:43893",
+      "type": "ss",
+      "server": "146.70.28.93",
+      "port": 43893,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 45.88.183.124:25578",
@@ -420,15 +439,6 @@
       "uuid": "63f92f3c-447c-4283-80b9-0af8e164cdad",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.44:52014",
-      "type": "vless",
-      "server": "154.47.19.44",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 45.89.106.101:40443",
@@ -674,29 +684,11 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 185.207.139.112:8443",
-      "type": "vless",
-      "server": "185.207.139.112",
-      "port": 8443,
-      "uuid": "d21b34d9-59af-42c1-87ed-1086c8f15678",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 157.173.30.213:443",
       "type": "vless",
       "server": "157.173.30.213",
       "port": 443,
       "uuid": "d21b34d9-59af-42c1-87ed-1086c8f15678",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.45:52014",
-      "type": "vless",
-      "server": "154.47.19.45",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -784,11 +776,11 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 193.219.97.198:443",
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.66.34:8443",
       "type": "vless",
-      "server": "193.219.97.198",
-      "port": 443,
-      "uuid": "99c5b713-dedf-4a10-8070-916ff3f49b0e",
+      "server": "152.53.66.34",
+      "port": 8443,
+      "uuid": "84a794a5-2420-4ca7-8e08-8d21571f36f3",
       "tls": true,
       "flow": ""
     },
@@ -802,18 +794,36 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 95.177.87.56:11371",
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.64.139:8443",
+      "type": "vless",
+      "server": "152.53.64.139",
+      "port": 8443,
+      "uuid": "84a794a5-2420-4ca7-8e08-8d21571f36f3",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 193.106.221.252:777",
+      "type": "vless",
+      "server": "193.106.221.252",
+      "port": 777,
+      "uuid": "3860cb10-39a8-4612-bbf2-7d87b650c29e",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 83.141.80.170:443",
       "type": "ss",
-      "server": "95.177.87.56",
-      "port": 11371,
+      "server": "83.141.80.170",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 95.177.87.46:11371",
+      "name": "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 45.89.105.218:443",
       "type": "ss",
-      "server": "95.177.87.46",
-      "port": 11371,
+      "server": "45.89.105.218",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     }
@@ -823,11 +833,9 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.80.170:443",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - TROJAN 185.126.236.44:443",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 212.113.106.243:12949",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 45.88.183.156:12794",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 152.53.1.57:8388",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 212.113.106.243:12949",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 138.124.90.40:46194",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 138.124.90.40:54052",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 138.124.90.40:40374",
@@ -837,16 +845,20 @@
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 154.47.19.43:19999",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 154.47.19.45:19999",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 31.77.117.18:19999",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.82.61:8443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.80.170:443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 138.124.90.40:35872",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 62.60.239.64:443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 185.207.139.112:8443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 31.77.117.9:19999",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 95.177.87.58:19999",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 212.113.106.243:13022",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.44:52014",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.45:52014",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 83.141.82.61:8443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 157.173.29.240:443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 62.60.239.64:443",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 146.70.28.93:43893",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 151.236.30.184:989",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 85.192.27.148:4443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 146.70.28.93:43893",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - HYSTERIA2 62.60.239.64:8443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - HY2 152.53.0.187:40443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 45.88.183.124:25578",
@@ -874,7 +886,6 @@
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 45.88.183.55:2053",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.49.144:22955",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.51.29:22955",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.44:52014",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 45.89.106.101:40443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 212.183.88.103:443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 212.183.88.194:443",
@@ -902,9 +913,7 @@
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 212.183.88.248:80",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 185.224.3.42:10443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 46.102.157.79:58210",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 185.207.139.112:8443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 157.173.30.213:443",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 154.47.19.45:52014",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 94.177.9.66:29825",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 67.159.17.62:443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 45.88.183.55:2053",
@@ -915,10 +924,12 @@
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 31.77.117.17:1270",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 154.47.19.44:1270",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 154.47.19.226:11371",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 193.219.97.198:443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.66.34:8443",
         "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.65.60:8443",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 95.177.87.56:11371",
-        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 95.177.87.46:11371"
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 152.53.64.139:8443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - VLESS 193.106.221.252:777",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 83.141.80.170:443",
+        "\uD83C\uDDE6\uD83C\uDDF9 Austria - SS 45.89.105.218:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,

@@ -8,13 +8,20 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.16:52014",
-      "type": "vless",
-      "server": "31.77.118.16",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.116:989",
+      "type": "ss",
+      "server": "192.36.27.116",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.94:989",
+      "type": "ss",
+      "server": "192.36.27.94",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 135.136.33.134:8443",
@@ -35,18 +42,28 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.179:40282",
-      "type": "ss",
-      "server": "193.29.107.179",
-      "port": 40282,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.16:52014",
+      "type": "vless",
+      "server": "31.77.118.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.197:38742",
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.7:52014",
+      "type": "vless",
+      "server": "31.77.118.7",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.79:989",
       "type": "ss",
-      "server": "193.29.107.197",
-      "port": 38742,
+      "server": "192.36.27.79",
+      "port": 989,
       "cipher": "auto",
       "password": ""
     },
@@ -59,10 +76,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.79:989",
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.179:40282",
       "type": "ss",
-      "server": "192.36.27.79",
-      "port": 989,
+      "server": "193.29.107.179",
+      "port": 40282,
       "cipher": "auto",
       "password": ""
     },
@@ -71,6 +88,14 @@
       "type": "ss",
       "server": "87.58.159.20",
       "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.197:38742",
+      "type": "ss",
+      "server": "193.29.107.197",
+      "port": 38742,
       "cipher": "auto",
       "password": ""
     },
@@ -141,15 +166,6 @@
       "port": 44539,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.7:52014",
-      "type": "vless",
-      "server": "31.77.118.7",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 31.77.118.6:11371",
@@ -224,14 +240,17 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.16:52014",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.116:989",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.94:989",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 135.136.33.134:8443",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 87.58.159.20:443",
-        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.179:40282",
-        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.197:38742",
-        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.211:43963",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.16:52014",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.7:52014",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 192.36.27.79:989",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.211:43963",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.179:40282",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 87.58.159.20:443",
+        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.197:38742",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SOCKS5 89.188.76.72:1080",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 45.148.31.0:15855",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - TROJAN 89.28.236.243:443",
@@ -241,7 +260,6 @@
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 145.225.74.146:8080",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 45.148.31.0:15855",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 193.29.107.181:44539",
-        "\uD83C\uDDE9\uD83C\uDDF0 Denmark - VLESS 31.77.118.7:52014",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 31.77.118.6:11371",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 31.77.118.17:1270",
         "\uD83C\uDDE9\uD83C\uDDF0 Denmark - SS 149.88.109.2:1270",

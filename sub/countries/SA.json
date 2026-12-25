@@ -8,13 +8,22 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 81.208.170.142:1500",
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.39.134:443",
       "type": "vless",
-      "server": "81.208.170.142",
-      "port": 1500,
-      "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
+      "server": "213.165.39.134",
+      "port": 443,
+      "uuid": "6a251a93-8eee-43b5-92ed-ecadedcfd0a8",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.56.102:443",
+      "type": "vless",
+      "server": "213.165.56.102",
+      "port": 443,
+      "uuid": "6338c01a-310e-42c3-bf4f-2a20e161054b",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VMESS 158.101.229.162:15227",
@@ -25,15 +34,6 @@
       "alterId": 0,
       "cipher": "auto",
       "tls": true
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.56.102:443",
-      "type": "vless",
-      "server": "213.165.56.102",
-      "port": 443,
-      "uuid": "6338c01a-310e-42c3-bf4f-2a20e161054b",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 154.205.134.155:24851",
@@ -74,6 +74,15 @@
       "server": "199.232.123.12",
       "port": 80,
       "uuid": "53fa8faf-ba4b-4322-9c69-a3e5b1555049",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 81.208.170.142:1500",
+      "type": "vless",
+      "server": "81.208.170.142",
+      "port": 1500,
+      "uuid": "sGLzG6kUwBpZd73sW0nq",
       "tls": true,
       "flow": ""
     },
@@ -123,6 +132,24 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.50.44:9443",
+      "type": "vless",
+      "server": "213.165.50.44",
+      "port": 9443,
+      "uuid": "c3db7657-88ce-42a6-b998-1e0364b277ac",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.50.47:9443",
+      "type": "vless",
+      "server": "213.165.50.47",
+      "port": 9443,
+      "uuid": "c3db7657-88ce-42a6-b998-1e0364b277ac",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 213.165.56.102:443",
       "type": "ss",
       "server": "213.165.56.102",
@@ -153,6 +180,22 @@
       "port": 443,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 213.165.50.44:9443",
+      "type": "ss",
+      "server": "213.165.50.44",
+      "port": 9443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 213.165.50.47:9443",
+      "type": "ss",
+      "server": "213.165.50.47",
+      "port": 9443,
+      "cipher": "auto",
+      "password": ""
     }
   ],
   "proxy_groups": [
@@ -160,24 +203,29 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 81.208.170.142:1500",
-        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VMESS 158.101.229.162:15227",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.39.134:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.56.102:443",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VMESS 158.101.229.162:15227",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - HY2 81.208.175.184:2052",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 154.205.134.155:24851",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 156.244.8.155:5004",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - TROJAN 91.209.253.216:2096",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 91.209.253.251:8880",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 199.232.123.12:80",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 81.208.170.142:1500",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 91.209.253.229:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 91.209.253.119:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 91.209.253.243:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 91.209.253.250:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 91.209.253.25:443",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.50.44:9443",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - VLESS 213.165.50.47:9443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 213.165.56.102:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 91.209.253.243:443",
         "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 91.209.253.250:443",
-        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 91.209.253.25:443"
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 91.209.253.25:443",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 213.165.50.44:9443",
+        "\uD83C\uDDF8\uD83C\uDDE6 Saudi Arabia - SS 213.165.50.47:9443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,

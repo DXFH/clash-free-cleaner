@@ -17,6 +17,24 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 103.224.84.7:443",
+      "type": "vless",
+      "server": "103.224.84.7",
+      "port": 443,
+      "uuid": "4859c235-2530-4062-9a0b-ea859cbbf861",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 82.110.49.16:52014",
+      "type": "vless",
+      "server": "82.110.49.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 119.59.98.52:443",
       "type": "vless",
       "server": "119.59.98.52",
@@ -26,9 +44,9 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 82.110.49.16:52014",
+      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 82.110.49.7:52014",
       "type": "vless",
-      "server": "82.110.49.16",
+      "server": "82.110.49.7",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
@@ -43,27 +61,18 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 82.110.49.7:52014",
-      "type": "vless",
-      "server": "82.110.49.7",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
+      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 43.254.132.220:989",
+      "type": "ss",
+      "server": "43.254.132.220",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 27.131.164.85:47121",
       "type": "ss",
       "server": "27.131.164.85",
       "port": 47121,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 43.254.132.220:989",
-      "type": "ss",
-      "server": "43.254.132.220",
-      "port": 989,
       "cipher": "auto",
       "password": ""
     },
@@ -143,6 +152,14 @@
       "port": 31557,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 119.59.98.52:443",
+      "type": "ss",
+      "server": "119.59.98.52",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
     }
   ],
   "proxy_groups": [
@@ -151,12 +168,13 @@
       "type": "url-test",
       "proxies": [
         "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 103.86.49.57:80",
-        "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 119.59.98.52:443",
+        "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 103.224.84.7:443",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 82.110.49.16:52014",
-        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 103.107.52.106:52351",
+        "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 119.59.98.52:443",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 82.110.49.7:52014",
-        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 27.131.164.85:47121",
+        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 103.107.52.106:52351",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 43.254.132.220:989",
+        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 27.131.164.85:47121",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - HY2 47.81.8.60:7788",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - HY2 141.195.112.28:9988",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 119.59.127.129:990",
@@ -167,7 +185,8 @@
         "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 212.80.213.140:31557",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - VLESS 38.54.33.177:28722",
         "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 158.173.247.130:19999",
-        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 212.80.213.140:31557"
+        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 212.80.213.140:31557",
+        "\uD83C\uDDF9\uD83C\uDDED Thailand - SS 119.59.98.52:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,

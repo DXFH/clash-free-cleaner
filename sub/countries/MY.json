@@ -8,20 +8,20 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 152.233.3.33:19999",
-      "type": "ss",
-      "server": "152.233.3.33",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - TROJAN 47.250.84.25:443",
       "type": "trojan",
       "server": "47.250.84.25",
       "port": 443,
       "password": "5931134d1cde66bf83a54acdfebe7ab2",
       "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 152.233.3.33:19999",
+      "type": "ss",
+      "server": "152.233.3.33",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 151.244.14.9:19999",
@@ -32,14 +32,22 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VMESS 47.250.84.25:443",
-      "type": "vmess",
-      "server": "47.250.84.25",
-      "port": 443,
-      "uuid": "",
-      "alterId": 0,
-      "cipher": "auto",
-      "tls": true
+      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 191.44.49.144:25565",
+      "type": "vless",
+      "server": "191.44.49.144",
+      "port": 25565,
+      "uuid": "a1c778c0-e423-44b0-9c4c-2bf890d25e79",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 191.44.49.144:25570",
+      "type": "vless",
+      "server": "191.44.49.144",
+      "port": 25570,
+      "uuid": "a1c778c0-e423-44b0-9c4c-2bf890d25e79",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 151.244.14.18:19999",
@@ -50,27 +58,18 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 202.59.10.102:989",
-      "type": "ss",
-      "server": "202.59.10.102",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 47.250.139.22:443",
-      "type": "vless",
-      "server": "47.250.139.22",
-      "port": 443,
-      "uuid": "adb16f46-ebc3-4f72-ba20-f8872dec43a9",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 223.25.246.4:8389",
       "type": "ss",
       "server": "223.25.246.4",
       "port": 8389,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 202.59.10.102:989",
+      "type": "ss",
+      "server": "202.59.10.102",
+      "port": 989,
       "cipher": "auto",
       "password": ""
     },
@@ -187,14 +186,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 47.254.200.156:443",
-      "type": "ss",
-      "server": "47.254.200.156",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 210.186.12.244:443",
       "type": "ss",
       "server": "210.186.12.244",
@@ -208,14 +199,14 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 152.233.3.33:19999",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - TROJAN 47.250.84.25:443",
+        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 152.233.3.33:19999",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 151.244.14.9:19999",
-        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VMESS 47.250.84.25:443",
+        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 191.44.49.144:25565",
+        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 191.44.49.144:25570",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 151.244.14.18:19999",
-        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 202.59.10.102:989",
-        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 47.250.139.22:443",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 223.25.246.4:8389",
+        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 202.59.10.102:989",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 47.250.212.59:2053",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - TROJAN 38.60.168.129:443",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - VLESS 47.250.195.135:20393",
@@ -229,7 +220,6 @@
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 47.250.132.147:443",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 47.250.139.249:443",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 47.254.255.125:443",
-        "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 47.254.200.156:443",
         "\uD83C\uDDF2\uD83C\uDDFE Malaysia - SS 210.186.12.244:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
