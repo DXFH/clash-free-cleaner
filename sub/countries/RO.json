@@ -8,6 +8,14 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - SS 194.14.217.115:989",
+      "type": "ss",
+      "server": "194.14.217.115",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - SS 154.46.31.106:443",
       "type": "ss",
       "server": "154.46.31.106",
@@ -950,42 +958,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.130:443",
-      "type": "vless",
-      "server": "187.54.9.130",
-      "port": 443,
-      "uuid": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.125:8443",
-      "type": "vless",
-      "server": "187.54.9.125",
-      "port": 8443,
-      "uuid": "8045f409-8bee-4719-9ca0-724d851628a3",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.125:443",
-      "type": "vless",
-      "server": "187.54.9.125",
-      "port": 443,
-      "uuid": "8045f409-8bee-4719-9ca0-724d851628a3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.129:443",
-      "type": "vless",
-      "server": "187.54.9.129",
-      "port": 443,
-      "uuid": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 109.104.106.149:443",
       "type": "vless",
       "server": "109.104.106.149",
@@ -1095,15 +1067,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.118.16:2087",
-      "type": "vless",
-      "server": "45.85.118.16",
-      "port": 2087,
-      "uuid": "38a43f18-b4d9-443f-9ff1-4cf9de3d666e",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 79.108.166.145:443",
       "type": "vless",
       "server": "79.108.166.145",
@@ -1119,6 +1082,15 @@
       "port": 443,
       "password": "600421cf-11d7-429f-a65b-c30397f1bc03",
       "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.118.16:2087",
+      "type": "vless",
+      "server": "45.85.118.16",
+      "port": 2087,
+      "uuid": "38a43f18-b4d9-443f-9ff1-4cf9de3d666e",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 103.76.131.46:443",
@@ -1218,6 +1190,7 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
+        "\uD83C\uDDF7\uD83C\uDDF4 Romania - SS 194.14.217.115:989",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - SS 154.46.31.106:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - SS 82.152.132.211:8044",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - SS 149.102.239.195:19999",
@@ -1330,10 +1303,6 @@
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.118.81:2087",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.118.88:2087",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.119.1:2087",
-        "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.130:443",
-        "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.125:8443",
-        "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.125:443",
-        "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 187.54.9.129:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 109.104.106.149:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 103.126.51.58:995",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.119.44:2083",
@@ -1347,9 +1316,9 @@
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - TROJAN 45.85.118.83:8443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.12.30.196:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 88.218.42.55:443",
-        "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.118.16:2087",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 79.108.166.145:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - TROJAN 38.180.35.145:443",
+        "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.85.118.16:2087",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 103.76.131.46:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 103.76.131.89:443",
         "\uD83C\uDDF7\uD83C\uDDF4 Romania - VLESS 45.12.31.143:8443",
