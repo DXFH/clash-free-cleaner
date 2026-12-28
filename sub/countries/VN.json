@@ -8,9 +8,42 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 103.162.14.250:25272",
+      "type": "vless",
+      "server": "103.162.14.250",
+      "port": 25272,
+      "uuid": "f592a058-bfb6-447e-b849-fd169b65b301",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 123.31.38.177:19999",
+      "type": "ss",
+      "server": "123.31.38.177",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.127:443",
+      "type": "trojan",
+      "server": "103.173.255.127",
+      "port": 443,
+      "password": "5623be5f-c9da-4511-81a9-b4b39b16edae",
+      "tls": true
+    },
+    {
       "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.234:443",
       "type": "trojan",
       "server": "103.173.255.234",
+      "port": 443,
+      "password": "5623be5f-c9da-4511-81a9-b4b39b16edae",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.195.236.24:443",
+      "type": "trojan",
+      "server": "103.195.236.24",
       "port": 443,
       "password": "5623be5f-c9da-4511-81a9-b4b39b16edae",
       "tls": true
@@ -24,36 +57,19 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 103.162.14.250:25272",
-      "type": "vless",
-      "server": "103.162.14.250",
-      "port": 25272,
-      "uuid": "f592a058-bfb6-447e-b849-fd169b65b301",
-      "tls": true,
-      "flow": ""
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.155.72:28443",
+      "type": "trojan",
+      "server": "103.173.155.72",
+      "port": 28443,
+      "password": "6f6ae34d-fe7f-4ca1-a912-ecc01386bdc4",
+      "tls": true
     },
     {
       "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.81.85.238:443",
       "type": "trojan",
       "server": "103.81.85.238",
       "port": 443,
-      "password": "b874173c-dfc6-40f4-9542-d973997f9659",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.127:443",
-      "type": "trojan",
-      "server": "103.173.255.127",
-      "port": 443,
-      "password": "5623be5f-c9da-4511-81a9-b4b39b16edae",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.195.236.24:443",
-      "type": "trojan",
-      "server": "103.195.236.24",
-      "port": 443,
-      "password": "8078dd51-d4d9-4024-89df-50e358a00a54",
+      "password": "52171d41-9367-429f-baa6-43660a6c84e4",
       "tls": true
     },
     {
@@ -63,31 +79,6 @@
       "port": 443,
       "password": "5623be5f-c9da-4511-81a9-b4b39b16edae",
       "tls": true
-    },
-    {
-      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.155.72:28443",
-      "type": "trojan",
-      "server": "103.173.155.72",
-      "port": 28443,
-      "password": "6f6ae34d-fe7f-4ca1-a912-ecc01386bdc4",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 123.31.38.177:19999",
-      "type": "ss",
-      "server": "123.31.38.177",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 150.95.109.109:2086",
-      "type": "vless",
-      "server": "150.95.109.109",
-      "port": 2086,
-      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 171.244.3.5:19999",
@@ -130,6 +121,15 @@
       "port": 989,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 150.95.109.109:2086",
+      "type": "vless",
+      "server": "150.95.109.109",
+      "port": 2086,
+      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 38.54.31.230:990",
@@ -3031,6 +3031,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 171.244.33.127:19999",
+      "type": "ss",
+      "server": "171.244.33.127",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 171.244.3.2:52014",
       "type": "vless",
       "server": "171.244.3.2",
@@ -3054,21 +3062,21 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.234:443",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.155.72:38000",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 103.162.14.250:25272",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.81.85.238:443",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.127:443",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.195.236.24:443",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.21:443",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.155.72:28443",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 123.31.38.177:19999",
-        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 150.95.109.109:2086",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.127:443",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.234:443",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.195.236.24:443",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.155.72:38000",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.155.72:28443",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.81.85.238:443",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - TROJAN 103.173.255.21:443",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 171.244.3.5:19999",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 103.163.24.22:56026",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 171.244.3.121:19999",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 146.196.67.231:443",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 103.238.213.96:989",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 150.95.109.109:2086",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 38.54.31.230:990",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 112.197.26.106:45310",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 112.197.26.106:45311",
@@ -3431,6 +3439,7 @@
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 103.245.237.124:58202",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 152.32.255.24:587",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 171.244.3.2:19999",
+        "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - SS 171.244.33.127:19999",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 171.244.3.2:52014",
         "\uD83C\uDDFB\uD83C\uDDF3 Vietnam - VLESS 171.244.3.5:52014"
       ],
