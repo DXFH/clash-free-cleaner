@@ -8,21 +8,20 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 185.255.123.90:989",
+      "type": "ss",
+      "server": "185.255.123.90",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 31.57.98.9:19999",
       "type": "ss",
       "server": "31.57.98.9",
       "port": 19999,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.7:52014",
-      "type": "vless",
-      "server": "31.57.98.7",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 31.57.98.18:19999",
@@ -33,9 +32,9 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.16:52014",
+      "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.7:52014",
       "type": "vless",
-      "server": "31.57.98.16",
+      "server": "31.57.98.7",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
@@ -59,13 +58,13 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 41.73.0.100:30002",
+      "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.16:52014",
       "type": "vless",
-      "server": "41.73.0.100",
-      "port": 30002,
-      "uuid": "593e6509-248a-4d3f-920d-a6bdd4392578",
+      "server": "31.57.98.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
-      "flow": "xtls-rprx-vision#NG \uD83C\uDDF3\uD83C\uDDEC | @Raydikalx | AA6FF3"
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF3\uD83C\uDDEC Nigeria - TROJAN 103.97.91.17:443",
@@ -81,14 +80,14 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
+        "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 185.255.123.90:989",
         "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 31.57.98.9:19999",
-        "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.7:52014",
         "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 31.57.98.18:19999",
-        "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.16:52014",
+        "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.7:52014",
         "\uD83C\uDDF3\uD83C\uDDEC Nigeria - HYSTERIA2 103.97.91.17:2443",
         "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 199.232.86.55:443",
         "\uD83C\uDDF3\uD83C\uDDEC Nigeria - SS 102.165.23.4:47121",
-        "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 41.73.0.100:30002",
+        "\uD83C\uDDF3\uD83C\uDDEC Nigeria - VLESS 31.57.98.16:52014",
         "\uD83C\uDDF3\uD83C\uDDEC Nigeria - TROJAN 103.97.91.17:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
