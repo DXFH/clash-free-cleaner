@@ -8,23 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.51:8443",
-      "type": "vless",
-      "server": "179.253.160.51",
-      "port": 8443,
-      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.36:19999",
-      "type": "ss",
-      "server": "151.244.213.36",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.18:19999",
       "type": "ss",
       "server": "151.244.213.18",
@@ -33,12 +16,13 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.239:19999",
-      "type": "ss",
-      "server": "103.14.27.239",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.51:8443",
+      "type": "vless",
+      "server": "179.253.160.51",
+      "port": 8443,
+      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 23.251.56.78:443",
@@ -67,30 +51,12 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.29:19999",
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.239:19999",
       "type": "ss",
-      "server": "103.14.27.29",
+      "server": "103.14.27.239",
       "port": 19999,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 140.99.164.184:443",
-      "type": "vless",
-      "server": "140.99.164.184",
-      "port": 443,
-      "uuid": "0a769f28-2789-49bf-97ce-e7d6bb736577",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.243.137.69:443",
-      "type": "vless",
-      "server": "151.243.137.69",
-      "port": 443,
-      "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.27:19999",
@@ -113,6 +79,14 @@
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.88.232.253:19999",
       "type": "ss",
       "server": "103.88.232.253",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.36:19999",
+      "type": "ss",
+      "server": "151.244.213.36",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -160,6 +134,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.29:19999",
+      "type": "ss",
+      "server": "103.14.27.29",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.77:19999",
       "type": "ss",
       "server": "103.14.27.77",
@@ -193,11 +175,29 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.243.137.69:443",
+      "type": "vless",
+      "server": "151.243.137.69",
+      "port": 443,
+      "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.244.213.7:52014",
       "type": "vless",
       "server": "151.244.213.7",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 140.99.164.184:443",
+      "type": "vless",
+      "server": "140.99.164.184",
+      "port": 443,
+      "uuid": "0a769f28-2789-49bf-97ce-e7d6bb736577",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -581,29 +581,29 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.51:8443",
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.36:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.18:19999",
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.239:19999",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.51:8443",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 23.251.56.78:443",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 179.253.160.59:8443",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.9:19999",
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.29:19999",
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 140.99.164.184:443",
-        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.243.137.69:443",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.239:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.27:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.245.115.7:52014",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.88.232.253:19999",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.36:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.244.213.16:52014",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.245.115.18:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.244.213.25:52014",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.245.115.9:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.207:19999",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.29:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 103.14.27.77:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.63:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.45:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.244.213.61:52014",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.243.137.69:443",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.244.213.7:52014",
+        "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 140.99.164.184:443",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 151.244.213.54:19999",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - VLESS 151.244.213.34:52014",
         "\uD83C\uDDE7\uD83C\uDDF7 Brazil - SS 179.253.160.51:8443",
