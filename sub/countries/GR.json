@@ -8,15 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 85.90.197.220:443",
-      "type": "vless",
-      "server": "85.90.197.220",
-      "port": 443,
-      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 94.241.172.107:443",
       "type": "vless",
       "server": "94.241.172.107",
@@ -26,14 +17,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 192.71.166.102:989",
-      "type": "ss",
-      "server": "192.71.166.102",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 82.47.179.16:52014",
       "type": "vless",
       "server": "82.47.179.16",
@@ -41,6 +24,32 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 85.90.197.220:443",
+      "type": "vless",
+      "server": "85.90.197.220",
+      "port": 443,
+      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 82.47.179.25:52014",
+      "type": "vless",
+      "server": "82.47.179.25",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 82.47.179.16:52014",
+      "type": "ss",
+      "server": "82.47.179.16",
+      "port": 52014,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 217.12.194.226:443",
@@ -60,23 +69,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 82.47.179.25:52014",
-      "type": "vless",
-      "server": "82.47.179.25",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 94.241.172.107:443",
-      "type": "ss",
-      "server": "94.241.172.107",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 194.150.167.52:47121",
       "type": "ss",
       "server": "194.150.167.52",
@@ -85,10 +77,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 82.47.179.16:52014",
+      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 94.241.172.107:443",
       "type": "ss",
-      "server": "82.47.179.16",
-      "port": 52014,
+      "server": "94.241.172.107",
+      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -107,6 +99,14 @@
       "port": 443,
       "password": "UexGnX2\u002BRhN8PB6GMyUL-8fNYvR1%3DJBzxm",
       "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 192.71.166.102:989",
+      "type": "ss",
+      "server": "192.71.166.102",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - TROJAN 185.126.238.78:443",
@@ -178,6 +178,14 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 85.90.197.220:443",
+      "type": "ss",
+      "server": "85.90.197.220",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
       "name": "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 217.12.194.226:443",
       "type": "ss",
       "server": "217.12.194.226",
@@ -191,18 +199,18 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 85.90.197.220:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 94.241.172.107:443",
-        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 192.71.166.102:989",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 82.47.179.16:52014",
+        "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 85.90.197.220:443",
+        "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 82.47.179.25:52014",
+        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 82.47.179.16:52014",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 217.12.194.226:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 45.153.229.146:3030",
-        "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 82.47.179.25:52014",
-        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 94.241.172.107:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 194.150.167.52:47121",
-        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 82.47.179.16:52014",
+        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 94.241.172.107:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 192.71.166.100:989",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - TROJAN 185.126.238.84:443",
+        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 192.71.166.102:989",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - TROJAN 185.126.238.78:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 85.90.197.120:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 94.131.16.12:443",
@@ -211,6 +219,7 @@
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - VLESS 31.22.116.225:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 31.22.116.198:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 31.22.116.225:443",
+        "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 85.90.197.220:443",
         "\uD83C\uDDEC\uD83C\uDDF7 Greece - SS 217.12.194.226:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
