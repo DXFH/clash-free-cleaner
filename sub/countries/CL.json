@@ -8,6 +8,15 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 130.94.104.132:443",
+      "type": "vless",
+      "server": "130.94.104.132",
+      "port": 443,
+      "uuid": "8380a294-f800-4fa1-aa02-fdaaf1e60316",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDF1 Chile - SS 207.210.103.18:19999",
       "type": "ss",
       "server": "207.210.103.18",
@@ -201,15 +210,6 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 130.94.104.132:443",
-      "type": "vless",
-      "server": "130.94.104.132",
-      "port": 443,
-      "uuid": "8380a294-f800-4fa1-aa02-fdaaf1e60316",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 155.181.43.62:60702",
       "type": "vless",
       "server": "155.181.43.62",
@@ -224,6 +224,7 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
+        "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 130.94.104.132:443",
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - SS 207.210.103.18:19999",
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - SS 207.210.103.9:19999",
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 207.210.103.16:52014",
@@ -246,7 +247,6 @@
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 45.194.10.83:8443",
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 45.194.10.82:8443",
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - TROJAN 130.94.104.210:443",
-        "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 130.94.104.132:443",
         "\uD83C\uDDE8\uD83C\uDDF1 Chile - VLESS 155.181.43.62:60702"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
