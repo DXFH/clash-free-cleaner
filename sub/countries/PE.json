@@ -8,14 +8,6 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.18:19999",
-      "type": "ss",
-      "server": "82.47.13.18",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 79.127.176.65:19999",
       "type": "ss",
       "server": "79.127.176.65",
@@ -24,9 +16,9 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.9:19999",
+      "name": "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.18:19999",
       "type": "ss",
-      "server": "82.47.13.9",
+      "server": "82.47.13.18",
       "port": 19999,
       "cipher": "auto",
       "password": ""
@@ -48,6 +40,14 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.9:19999",
+      "type": "ss",
+      "server": "82.47.13.9",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 138.186.143.32:990",
@@ -79,11 +79,11 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.18:19999",
         "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 79.127.176.65:19999",
-        "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.9:19999",
+        "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.18:19999",
         "\uD83C\uDDF5\uD83C\uDDEA Peru - VLESS 82.47.13.7:52014",
         "\uD83C\uDDF5\uD83C\uDDEA Peru - VLESS 82.47.13.16:52014",
+        "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 82.47.13.9:19999",
         "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 138.186.143.32:990",
         "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 138.186.143.32:989",
         "\uD83C\uDDF5\uD83C\uDDEA Peru - SS 190.120.229.28:989"
