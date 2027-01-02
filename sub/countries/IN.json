@@ -8,12 +8,12 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - TROJAN 152.67.160.174:443",
-      "type": "trojan",
-      "server": "152.67.160.174",
-      "port": 443,
-      "password": "54080134-2cba-4535-8599-95650bd9aa54",
-      "tls": true
+      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - SS 43.204.29.0:805",
+      "type": "ss",
+      "server": "43.204.29.0",
+      "port": 805,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 206.189.135.13:41856",
@@ -25,21 +25,12 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 139.59.46.188:37548",
-      "type": "vless",
-      "server": "139.59.46.188",
-      "port": 37548,
-      "uuid": "976191fd-e929-467e-98b4-1349f58907d5",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - SS 43.204.29.0:805",
-      "type": "ss",
-      "server": "43.204.29.0",
-      "port": 805,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - TROJAN 152.67.160.174:443",
+      "type": "trojan",
+      "server": "152.67.160.174",
+      "port": 443,
+      "password": "54080134-2cba-4535-8599-95650bd9aa54",
+      "tls": true
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 139.59.58.120:31855",
@@ -110,6 +101,15 @@
       "port": 19999,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 139.59.46.188:37548",
+      "type": "vless",
+      "server": "139.59.46.188",
+      "port": 37548,
+      "uuid": "976191fd-e929-467e-98b4-1349f58907d5",
+      "tls": true,
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEE\uD83C\uDDF3 India - SS 172.105.54.131:6697",
@@ -441,6 +441,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 103.227.210.196:443",
+      "type": "vless",
+      "server": "103.227.210.196",
+      "port": 443,
+      "uuid": "57baed4d-3d0b-450a-b146-593b7de22b72",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 172.105.252.35:443",
       "type": "vless",
       "server": "172.105.252.35",
@@ -588,10 +597,9 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDEE\uD83C\uDDF3 India - TROJAN 152.67.160.174:443",
-        "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 206.189.135.13:41856",
-        "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 139.59.46.188:37548",
         "\uD83C\uDDEE\uD83C\uDDF3 India - SS 43.204.29.0:805",
+        "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 206.189.135.13:41856",
+        "\uD83C\uDDEE\uD83C\uDDF3 India - TROJAN 152.67.160.174:443",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 139.59.58.120:31855",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 148.113.5.44:443",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 217.217.250.170:443",
@@ -600,6 +608,7 @@
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 155.117.141.7:52014",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 178.212.35.198:443",
         "\uD83C\uDDEE\uD83C\uDDF3 India - SS 155.117.141.9:19999",
+        "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 139.59.46.188:37548",
         "\uD83C\uDDEE\uD83C\uDDF3 India - SS 172.105.54.131:6697",
         "\uD83C\uDDEE\uD83C\uDDF3 India - SS 172.105.39.228:3306",
         "\uD83C\uDDEE\uD83C\uDDF3 India - SS 185.166.84.79:47553",
@@ -655,6 +664,7 @@
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 138.252.100.85:32351",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 151.101.158.204:80",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 138.252.100.85:33659",
+        "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 103.227.210.196:443",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 172.105.252.35:443",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 172.105.252.35:2003",
         "\uD83C\uDDEE\uD83C\uDDF3 India - VLESS 217.217.249.70:43000",
